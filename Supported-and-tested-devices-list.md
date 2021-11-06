@@ -10,11 +10,11 @@ For light control, 7 different protocols are implemented:
 - APIv6 - 65-bytes command, 8-bit color, no effects, hardware dim (Alienware monitors (Microchip OEM))
 
 For fan/power control, 5 different protocols are implemented:
-- AMW1 Notebook - Custom AWCC interface, boost-controlled fans, power (can be fake) and Nvidia GPU power control (Most current devices - m15/m17 any release, x15/x17, Area51mR2)
-- AMWW Notebook - Custom AWCC interface, boost-controlled fans, power (can be fake) and Nvidia GPU power control (Most Dell G-series notebooks)
-- AMW3 Notebook - Custom AWCC interface, boost-controlled fans, power control (Dell G5 15, some other AMD-based)
+- AMW1 Notebook - Custom AWCC interface, boost-controlled fans, overboost, power and Nvidia GPU power control (Most current devices - m15/m17 any release, x15/x17, Area51mR2)
+- AMWW Notebook - Custom AWCC interface, boost-controlled fans, power and Nvidia GPU power control (Most Dell G-series notebooks)
+- AMW3 Notebook - Custom AWCC interface, boost-controlled fans, overboost, power control (Dell G5 15, some other AMD-based)
 - AMW1 Desktop - same like notebook, but have different command codes, and no GPU power control (Aurora desktops)
-- AMW0/EC0 Notebook - EC0 calls interface, direct (PWM) fan control (Older Alienware/Dell notebooks, now only 13R2 supported)
+- AMW0/EC0 Notebook - EC0 calls interface, direct (PWM) fan control, overboost (Older Alienware/Dell notebooks, now only 13R2 supported)
 
 External mouses and keyboards are not supported yet, feel free to open an issue if you want to add support for it, but be ready to help with testing!
 Some monitors are supported in beta.
