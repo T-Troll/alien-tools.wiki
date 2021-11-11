@@ -7,7 +7,8 @@ For light control, 7 different protocols are implemented:
 - APIv3 - 12-bytes command, 8-bit color, 2 effects, power button, hardware on/off (Newer devices - 17R5)
 - APIv4 - 34-bytes command, 8-bit color, 7 effects, power button, hardware dim/on/off (Most current devices - m15/m17 any release, x15/x17, Area51mR2, Dell G-series)
 - APIv5 - 64-bytes command, 8-bit color, 9 global effects, hardware dim/on/off (Devices with per-key RGB keyboard (DARFON OEM) - m15/17R3 and higher, x15/x17)
-- APIv6 - 65-bytes command, 8-bit color, no effects, hardware dim (Alienware monitors (Microchip OEM))
+- APIv6 - 65-bytes command, 8-bit color, 2 effects (not supported yet), hardware dim (Alienware monitors (Microchip OEM)) - NOT TESTED!
+- APIv7 - 65-bytes command, 8-bit color, 2 effects (not supported yet), hardware dim/on/off (Alienware mouses (Primax OEM)) - NOT TESTED!
 
 For fan/power control, 5 different protocols are implemented:
 - AMW1 Notebook - Custom AWCC interface, boost-controlled fans, overboost, power and Nvidia GPU power control (Most current devices - m15/m17 any release, x15/x17, Area51mR2)
