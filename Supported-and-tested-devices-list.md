@@ -17,7 +17,7 @@ For fan/power control, 5 different protocols are implemented:
 - AMW1 Desktop - same like notebook, but have different command codes, and no GPU power control (Aurora desktops)
 - AMW0/EC0 Notebook - EC0 calls interface, direct (PWM) fan control, overboost (Older Alienware/Dell notebooks, now only 13R2 supported)
 
-External mouses and keyboards are not supported yet, feel free to open an issue if you want to add support for it, but be ready to help with testing!
+External keyboards are not supported yet, feel free to open an issue if you want to add support for it, but be ready to help with testing!
 Some monitors are supported in beta.
 
 Tested devices:
