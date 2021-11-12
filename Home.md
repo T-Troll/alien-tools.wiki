@@ -1,1 +1,5 @@
-Welcome to the alienfx-tools wiki!
+Welcome to the AlienFX-Tools wiki!
+
+- [[Supported devices and chip list|Supported-and-tested-devices-list]]
+- [[How to add new light device|How-to-collect-data-for-the-new-light-device]]
+- Details about tools (How-It-Works)
