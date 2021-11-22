@@ -1,14 +1,16 @@
 AlienFX-tools support virtually any Alienware and Dell G-series devices.
 
-For light control, 7 different protocols are implemented:
-- APIv0 - ACPI-controlled lights, 8-bit color, no effects, no hardware dim/on/off (Aurora desktops - Aurora R7)
-- APIv1 - 8-bytes command, 8-bit color, 2 effects, power button, hardware on/off (The oldest devices - m11x, m14x, m15x)
-- APIv2 - 9-bytes command, 4-bit color, 2 effects, power button, hardware on/off (Old devices - 13R2, 17R3)
-- APIv3 - 12-bytes command, 8-bit color, 2 effects, power button, hardware on/off (Newer devices - 17R5)
-- APIv4 - 34-bytes command, 8-bit color, 7 effects, power button, hardware dim/on/off (Most current devices - m15/m17 any release, x15/x17, Area51mR2, Dell G-series)
-- APIv5 - 64-bytes command, 8-bit color, 9 global effects, hardware dim/on/off (Devices with per-key RGB keyboard (DARFON OEM) - m15/17R3 and higher, x15/x17)
-- APIv6 - 65-bytes command, 8-bit color, 2 effects (not supported yet), hardware dim (Alienware monitors (Microchip OEM)) - NOT TESTED!
-- APIv7 - 65-bytes command, 8-bit color, 2 effects (not supported yet), hardware dim/on/off (Alienware mouses (Primax OEM)) - NOT TESTED!
+For light control, 8 different protocols are implemented:
+API version|Interface type|Command size|Bits-per-color|Hardware effects|Power button|Hardware brightness|Hardware on/off|Device example
+:---|---|---|---|---|---|---|---|---
+APIv0|ACPI|3 bytes|8-bit|No|No|No|No|Aurora R7
+APIv1|HID Report|8 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware m11x, m14x, m15x
+APIv2|HID Report|9 bytes|4-bit|2, per-light|Yes|No|Yes|Alienware 13R2, 17R3
+APIv3|HID Report|12 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware 17R5
+APIv4|HID Report|34 bytes|8-bit|7, per-light|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2, Dell G-series
+APIv5|HID Feature|64 bytes|8-bit|9, global|No|Yes|Yes|Devices with per-key RGB keyboard
+APIv6|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware monitors (NOT TESTED!)
+APIv7|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware mouses
 
 For fan/power control, 5 different protocols are implemented:
 - AMW1 Notebook - Custom AWCC interface, boost-controlled fans, overboost, power and Nvidia GPU power control (Most current devices - m15/m17 any release, x15/x17, Area51mR2)
