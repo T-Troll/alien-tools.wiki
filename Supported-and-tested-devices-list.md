@@ -25,30 +25,18 @@ External keyboards are not supported yet, feel free to open an issue if you want
 Some monitors are supported in early beta.
 
 Tested devices:
-- `Alienware Area51m-R2` Per-key keyboard lights (API v4 + API v5)
-  - APIv5 for keyboard lights, APIv4 for rest (tron, power)
-  - AMW1 fan control
-- `Alienware m15R3-R4` Per-key keyboard lights (API v4 + API v5)
-  - APIv5 for keyboard lights, APIv4 for rest (tron, power)
-  - AMW1 fan control
-- `Alienware m15R1-R4` 4-zone keyboard lights (API v4)
-  - APIv4 for all lights, including 4 keyboard zones
-  - AMW1 fan control
-- `Alienware m17R1` (API v4)
-  - APIv4 for all lights, including 4 keyboard zones
-  - AMW1 fan control 
-- `Dell G7/G5/G5SE` (API v4)
-  - APIv4 for all lights, including 4 keyboard zones
-  - AMW1/AMWW(SE)/AMW3(G5 15) fan control
-- `Alienware 17R5` (API v3)
-  - APIv3 for all lights, including 4 keyboard zones
-  - AMW0 fan control (not tested, maybe need new profile)
-- `Alienware 13R2` (API v2)
-  - APIv2 for all lights, including 4 keyboard zones
-  - AMW0 fan control
-- `Alienware M14x` (API v1)
-  - APIv1 for all lights, including 4 keyboard zones
-  - No fan control (for now)
-- `Alienware Arena R7` (API v0 (ACPI))
-  - APIv0 for all lights
-  - AMW1 fan control
+Type|Name|Tron|Keyboard|Fan|Notes
+:---|---|---|---|---|---
+Notebook|Alienware Area51m-R2|APIv4|API v5|AMW1|
+Notebook|Alienware m15R3-R4|APIv4|APIv5|AMW1|
+Notebook|Alienware m15R1-R4|APIv4|APIv4|AMW1|4-zone keyboard light model
+Notebook|Alienware m17R1|APIv4|APIv4|AMW1|4-zone keyboard light model
+Notebook|Dell G7/G5|APIv4|APIv4|AMW1|
+Notebook|Dell G5SE|APIv4|APIv4|AMWW|
+Notebook|Dell G5 15|APIv4|APIv4|AMW3|
+Notebook|Alienware 17R5|APIv3|APIv3|AMW0|Fan control not tested
+Notebook|Alienware 13R2|APIv2|APIv2|AMW0|
+Notebook|Alienware M14x|APIv1|APIv1|No|
+Desktop|Alienware Aurora R7|APIv0|No|AMW1|
+Mouse|Alienware AW610M|APIv7|No|No|In development
+Monitor|Alienware AW3420DW|APIv6|No|No|At early development stage
