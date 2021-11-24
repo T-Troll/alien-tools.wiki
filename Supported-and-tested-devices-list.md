@@ -3,7 +3,7 @@ AlienFX-tools support virtually any Alienware and Dell G-series devices.
 For light control, 8 different protocols are implemented:
 API version|Interface type|Command size|Bits-per-color|Hardware effects|Power button|Hardware brightness|Hardware on/off|Device example
 :---|---|---|---|---|---|---|---|---
-APIv0|ACPI|3 bytes|8-bit|No|No|No|No|Aurora R7
+APIv0|ACPI|4 bytes|8-bit|No|No|No|No|Aurora R7
 APIv1|HID Report|8 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware m11x, m14x, m15x
 APIv2|HID Report|9 bytes|4-bit|2, per-light|Yes|No|Yes|Alienware 13R2, 17R3
 APIv3|HID Report|12 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware 17R5
