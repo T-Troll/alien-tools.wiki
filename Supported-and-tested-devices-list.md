@@ -28,8 +28,8 @@ Tested devices:
 Type|Name|Tron|Keyboard|Fan|Notes
 :---|---|---|---|---|---
 Notebook|Alienware Area51m-R2|APIv4|API v5|AMW1|
-Notebook|Alienware m15R3-R4|APIv4|APIv5|AMW1|
-Notebook|Alienware m15R1-R4|APIv4|APIv4|AMW1|4-zone keyboard light model
+Notebook|Alienware m15R3-R5|APIv4|APIv5|AMW1|
+Notebook|Alienware m15R1-R5|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Alienware m17R1|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Dell G7/G5|APIv4|APIv4|AMW1|
 Notebook|Dell G5SE|APIv4|APIv4|AMWW|
