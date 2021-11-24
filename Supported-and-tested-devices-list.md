@@ -10,7 +10,7 @@ APIv3|HID Report|12 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware 17R5
 APIv4|HID Report|34 bytes|8-bit|7, per-light|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2, Dell G-series
 APIv5|HID Feature|64 bytes|8-bit|9, global|No|Yes|Yes|Devices with per-key RGB keyboard
 APIv6|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware monitors (NOT TESTED!)
-APIv7|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware mouses
+APIv7|USB Interrupt|65 bytes|8-bit|6, per-light|No|Yes|Yes|Alienware mouses
 
 For fan/power control, 5 different protocols are implemented:
 ACPI code|Device Type|Control type|Fan control|Overboost|Power control|GPU control|Device example
