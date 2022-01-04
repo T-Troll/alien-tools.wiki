@@ -36,7 +36,10 @@ Notebook|Dell G5SE|APIv4|APIv4|AMWW|
 Notebook|Dell G5 15|APIv4|APIv4|AMW3|
 Notebook|Alienware 17R5|APIv3|APIv3|AMW0|Fan control not tested
 Notebook|Alienware 13R2|APIv2|APIv2|AMW0|
+Notebook|Alienware 15R2|APIv2|APIv2|AMW0|Issues with indicator lights
 Notebook|Alienware M14x|APIv1|APIv1|No|
 Desktop|Alienware Aurora R7|APIv0|No|AMW1|
+Desktop|Alienware Aurora R10|APIv4|No|AMW1|
+Desktop|Alienware Aurora R12|APIv4|No|AMW1|
 Mouse|Alienware AW610M|APIv7|No|No|In development
 Monitor|Alienware AW3420DW|APIv6|No|No|At early development stage
