@@ -15,7 +15,7 @@ APIv7|USB Interrupt|65 bytes|8-bit|6, per-light|No|Yes|Yes|Alienware mouses
 For fan/power control, 6 different protocols are implemented:
 ACPI code|Device Type|Control type|Fan control|Overboost|Power control|GPU control|Device example
 :---|---|---|---|---|---|---|---
-AMW1|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2
+AMW1|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2, Aurora R10-R12(!)
 AMWW|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Dell G-series Intel
 AMW3|Notebook|Custom AWCC|Boost|Yes|Yes|No|Dell G5 15, G-series AMD
 AMW1|Desktop|Custom AWCC|Boost|Yes|Yes|No|Alienware Aurora desktops
