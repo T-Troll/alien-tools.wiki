@@ -12,13 +12,14 @@ APIv5|HID Feature|64 bytes|8-bit|9, global|No|Yes|Yes|Devices with per-key RGB k
 APIv6|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware monitors (Doesn't work correctly now, need more testing)
 APIv7|USB Interrupt|65 bytes|8-bit|6, per-light|No|Yes|Yes|Alienware mouses
 
-For fan/power control, 5 different protocols are implemented:
+For fan/power control, 6 different protocols are implemented:
 ACPI code|Device Type|Control type|Fan control|Overboost|Power control|GPU control|Device example
 :---|---|---|---|---|---|---|---
 AMW1|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2
 AMWW|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Dell G-series Intel
 AMW3|Notebook|Custom AWCC|Boost|Yes|Yes|No|Dell G5 15, G-series AMD
 AMW1|Desktop|Custom AWCC|Boost|Yes|Yes|No|Alienware Aurora desktops
+WMI2|Desktop|Custom AWCC|Boost|No|No|Area 51 R4
 AMW0|Notebook|EC r/w|Direct|Yes|No|No|Older Alienware/Dell notebooks, now only 13R2 supported
 
 External keyboards are not supported yet, feel free to open an issue if you want to add support for it, but be ready to help with testing!
@@ -41,5 +42,6 @@ Notebook|Alienware M14x|APIv1|APIv1|No|
 Desktop|Alienware Aurora R7|APIv0|No|AMW1|
 Desktop|Alienware Aurora R10|APIv4|No|AMW1|
 Desktop|Alienware Aurora R12|APIv4|No|AMW1|
+Desktop|Alienware Area 51 R4|Unknown|No|WMI2|Fan updates are slow die to BIOS limitation
 Mouse|Alienware AW610M|APIv7|No|No|In development
 Monitor|Alienware AW3420DW|APIv6|No|No|At early development stage
