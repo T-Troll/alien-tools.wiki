@@ -19,7 +19,7 @@ AMW1|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR
 AMWW|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Dell G-series Intel
 AMW3|Notebook|Custom AWCC|Boost|Yes|Yes|No|Dell G5 15, G-series AMD
 AMW1|Desktop|Custom AWCC|Boost|Yes|Yes|No|Alienware Aurora desktops
-WMI2|Desktop|Custom AWCC|Boost|No|No|Area 51 R4
+WMI2|Desktop|Custom AWCC|Boost|Yes|Unknown|No|Area 51 R4
 AMW0|Notebook|EC r/w|Direct|Yes|No|No|Older Alienware/Dell notebooks, now only 13R2 supported
 
 External keyboards are not supported yet, feel free to open an issue if you want to add support for it, but be ready to help with testing!
