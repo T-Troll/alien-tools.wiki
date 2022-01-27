@@ -13,6 +13,8 @@ APIv6|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware m
 APIv7|USB Interrupt|65 bytes|8-bit|6, per-light|No|Yes|Yes|Alienware mouses
 APIv8|HID Feature/USB Interrupt|65 bytes|8-bit|(not supported yet)|No|Unknown|Unknown|Alienware AW768 keyboard (Under development)
 
+External monitors and external keyboards are under development and can not work correctly.
+
 For fan/power control, 6 different protocols are implemented:
 ACPI code|Device Type|Control type|Fan control|Overboost|Power control|GPU control|Device example
 :---|---|---|---|---|---|---|---
@@ -22,9 +24,6 @@ AMW3|Notebook|Custom AWCC|Boost|Yes|Yes|No|Dell G5 15, G-series AMD
 AMW1|Desktop|Custom AWCC|Boost|Yes|Yes|No|Alienware Aurora desktops
 WMI2|Desktop|Custom AWCC|Boost|Yes|Unknown|No|Area 51 R4
 AMW0|Notebook|EC r/w|Direct|Yes|No|No|Older Alienware/Dell notebooks, now only 13R2 supported
-
-External keyboards are not supported yet, feel free to open an issue if you want to add support for it, but be ready to help with testing!
-Some monitors are supported in early beta.
 
 Tested devices:
 Type|Name|Tron|Keyboard|Fan|Notes
