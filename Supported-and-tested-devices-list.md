@@ -28,7 +28,7 @@ AMW0|Notebook|EC r/w|Direct|Yes|No|No|Older Alienware/Dell notebooks, now only 1
 Tested devices:
 Type|Name|Tron|Keyboard|Fan|Notes
 :---|---|---|---|---|---
-Notebook|Alienware Area51m-R2|APIv4|API v5|AMW1|
+Notebook|Alienware Area51m-R2|APIv4|APIv5|AMW1|
 Notebook|Alienware m15R3-R5|APIv4|APIv5|AMW1|
 Notebook|Alienware m15R1-R5|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Alienware m17R1|APIv4|APIv4|AMW1|4-zone keyboard light model
