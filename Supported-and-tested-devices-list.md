@@ -45,3 +45,4 @@ Desktop|Alienware Aurora R12|APIv4|No|AMW1|
 Desktop|Alienware Area 51 R4|Unknown|No|WMI2|Fan updates are slow die to BIOS limitation
 Mouse|Alienware AW610M|APIv7|No|No|In development
 Monitor|Alienware AW3420DW|APIv6|No|No|At early development stage
+Keyboard|Alienware AW768|No|APIv8|No|At early development stage
