@@ -21,6 +21,8 @@ This is a one-time operation to detect/set your system lights, it will be stored
 7.7 Continue from 7.3 until all lights will be defined. Previously defined lights will change color to black.
 7.8 You can remove unused lights pressing "-" button - both after adding them all (recommended) or at point 7.6.
 
+I will appreciate if you share your manually-defined lights for community. To do so, press "Save lights" button (it also can be used for backup), and share the text file with light settings it generates with me.
+
 What also good to know about this operation:
 - Some systems (Alienware Aurora R10-R13) will be detected as "Notebook" at point 3, because they use notebook light control chip.
 - Some systems (m15R2-R7) with 4-zone (not per-key) RGB keyboard can have separate "phantom" keyboard device. Ignore it, keyboard lights controlled by main device in this case.
@@ -42,3 +44,27 @@ What also good to know about this operation:
   - Most of them require non-default values for Speed and Length to operate - don't forget to move it a bit for check.
 
 Initial setup complete, you can now play with hardware and software effects, profiles, light groups!
+
+## Fan control first-time setup
+
+1. Start `AlienFX-GUI` (in case you need both lights and fans control) or `AlienFan-GUI` (in case you need fan control only).
+2. For `AlienFX-GUI`, switch to "Settings" tab and check "Enable fan control".
+3. You can have error message "Fan control didn't start" - this means you system not supported yet. Feel free to open issue here to support it.
+4. For `AlienFX-GUI`, switch to "Fans" tab.
+5. Switch Power Mode to "Manual".
+6. Select temperature sensor you like from left list.
+7. Check the fans it should control into middle fans list (usually first one is CPU fan, second one is GPU for notebooks).
+8. Define boost curve for each of checked fans:
+8.1 You can click anywhere inside the fan curve window to add a new point into it (or click on an existing point to drag it to the other position).
+8.2 Keep pressing left mouse button to drag new point to desired temperature/boost position.
+8.3 You can click right mouse button to any point to remove it.
+9. Continue from point 6 for different sensor/fans combination.
+
+What also good to know about fan control:
+- Fan boost can only be controlled in Manual Power mode. It will not work (but can be defined/modified) if any other mode selected.
+- Power modes is the same as "Thermal" profiles into AWCC, so you can check (and rename) it according to your system settings.
+- There are system keyboard shortcuts to change Power Mode - CTRL+ALT+0 for manual, CTRL+ALT+1..5 for pre-defined by system.
+
+
+Good luck and feel free to discus here or at Discord support server!
+
