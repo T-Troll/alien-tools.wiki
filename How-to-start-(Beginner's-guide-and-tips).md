@@ -6,7 +6,7 @@ This is a one-time operation to detect/set your system lights, it will be stored
 
 ### Lights mapping
 1. Start `AlienFX-GUI`.
-2. If you have message "No Alienware light devices detected", you light devices not supported yet or Windows does not detect it, and light control not available for your system yet. The exception here is ACPI-controlled lights (Alienware Aurora R6-R8). If you have one of these systems, press "Yes" in message dialogue, cancel detection dialogue, switch to "Settings" tab and check "Enable fan control" checkbox, then restart app.
+2. If you have message "No Alienware light devices detected", you light devices not supported or Windows does not detect it, and light control not available for your system yet. The exception here is ACPI-controlled lights (Alienware Aurora R6-R8). If you have one of these systems, press "Yes" in message dialogue, cancel detection dialogue, switch to "Settings" tab and check "Enable fan control" checkbox, then restart app.
 3. After any light device detected, you will see "New device detection" dialogue. Left side is the list of devices detected as present into your system, right side is possible alternatives from my device's database for each of them.
 4. Select devices into this dialogue one-by-one, and choose the correct alternative for each of them. If your device not listed, DO NOT select other "close" device - they all have different mappings and settings, just select "Manual" - you define lights by yourself later.
 5. Press "OK" to apply pre-defined settings for your devices.
