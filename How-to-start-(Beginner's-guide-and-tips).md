@@ -61,6 +61,7 @@ Initial setup complete, you can now play with hardware and software effects, pro
 9. Continue from point 6 for different sensor/fans combination.
 
 What also good to know about fan control:
+- It's a good idea to run `AlienFan-OverBoost` once - it will detect possibility and values to run fans over 100% of nominal. This operation took some minutes, and require no other fan control apps running (so quit AlienFX/AlienFan GUI before run it).
 - Fan boost can only be controlled in Manual Power mode. It will not work (but can be defined/modified) if any other mode selected.
 - Power modes is the same as "Thermal" profiles into AWCC, so you can check (and rename) it according to your system settings.
 - There are system keyboard shortcuts to change Power Mode - CTRL+ALT+0 for manual, CTRL+ALT+1..5 for pre-defined by system.
