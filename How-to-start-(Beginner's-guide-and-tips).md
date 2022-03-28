@@ -12,14 +12,14 @@ This is a one-time operation to detect/set your system lights, it will be stored
 5. Press "OK" to apply pre-defined settings for your devices.
 6. In case all of your devices detected, go to "Lights setup" topic below.
 7. If some devices not detected, you need to define lights for it by yourself. To doing this:
-7.1 Select device not detected into "Devices:" dropdown box.
-7.2 You can change device name (f.e. "m15R5 RGB keyboard") by entering it into this box after selection.
-7.3 Now tricky part. Press "+" button above "Lights" list, it will add light into it.
-7.4 Check which light change color to green (you can change this color pressing "Test color" button and selecting other one).
-7.5 If you found a light becoming green, double-click at light name and type its name there, press Enter then finish.
-7.6 If you have no reaction, this means no light with this ID at your system, just continue to add new one.
-7.7 Continue from 7.3 until all lights will be defined. Previously defined lights will change color to black.
-7.8 You can remove unused lights pressing "-" button - both after adding them all (recommended) or at point 7.6.
+    1. Select device not detected into "Devices:" dropdown box.
+    2. You can change device name (f.e. "m15R5 RGB keyboard") by entering it into this box after selection.
+    3. Now tricky part. Press "+" button above "Lights" list, it will add light into it.
+    4. Check which light change color to green (you can change this color pressing "Test color" button and selecting other one).
+    5. If you found a light becoming green, double-click at light name and type its name there, press Enter then finish.
+    6. If you have no reaction, this means no light with this ID at your system, just continue to add new one.
+    7. Continue from 7.3 until all lights will be defined. Previously defined lights will change color to black.
+    8. You can remove unused lights pressing "-" button - both after adding them all (recommended) or at point 7.6.
 
 I will appreciate if you share your manually-defined lights for community. To do so, press "Save lights" button (it also can be used for backup), and share the text file with light settings it generates with me.
 
@@ -55,9 +55,9 @@ Initial setup complete, you can now play with hardware and software effects, pro
 6. Select temperature sensor you like from left list.
 7. Check the fans it should control into middle fans list (usually first one is CPU fan, second one is GPU for notebooks).
 8. Define boost curve for each of checked fans:
-8.1 You can click anywhere inside the fan curve window to add a new point into it (or click on an existing point to drag it to the other position).
-8.2 Keep pressing left mouse button to drag new point to desired temperature/boost position.
-8.3 You can click right mouse button to any point to remove it.
+    1. You can click anywhere inside the fan curve window to add a new point into it (or click on an existing point to drag it to the other position).
+    2. Keep pressing left mouse button to drag new point to desired temperature/boost position.
+    3. You can click right mouse button to any point to remove it.
 9. Continue from point 6 for different sensor/fans combination.
 
 What also good to know about fan control:
