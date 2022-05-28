@@ -45,7 +45,7 @@ Notes:
 
 !["Colors" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-colors-6.png?raw=true)
 
-The new zones on "Colors" (and, in fact, all light-control-related tabs) are light grids and "Zones".
+The new zones on "Colors" (and, in fact, all light-control-related tabs) are light grids and "Zones". Grid cell color represent prediction of the final light colors (from-to), based on all zones setting (colors, monitoring, haptics) and selected effect's mode (like "Light info" block before).  
 
 "Zones" block is similar to "Groups" (in fact, your old groups will be present here in case you define some before) for different selections from grids, so you can define a new zone by pressing "+" button and then select a shape from the grid. The left column shows how many physical lights assigned to this zone.  
 
@@ -65,3 +65,13 @@ The rest is the same as V5, but some notes:
 
 !["Haptics" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-haptics-6.png?raw=true)
 
+As well as zones and grids, frequency selection method is changed to graphical here.
+
+First, create/select Reactions Group, then left-click to spectrum bar to add/remove frequency from it.  
+Red line presents maximal reaction power (formerly hi-cut), green line - minimal reaction power (formerly low-cut). You can click and drag it to desired position.  
+"X" button clear all frequencies from selected group, "-" removes it.
+Then mouse pointer inside the spectrum window, you will see a tool tip with frequency range and power for current mouse position.
+
+## "Profiles" tab
+
+!["Profiles" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-profiles-6.png?raw=true)
