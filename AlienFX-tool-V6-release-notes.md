@@ -1,5 +1,7 @@
 # What's new in AlienFX-Tools release 6
 
+**WARNING!** If you plan to migrate from version 5 or earlier, first run `alienfx-conv` from alienfx-tools folder to convert setting to the new format!
+
 `AlienFX-GUI` was completely rebuild, about 70% of code is new or rewrote.
 
 Most important, the approach to light control changed.
