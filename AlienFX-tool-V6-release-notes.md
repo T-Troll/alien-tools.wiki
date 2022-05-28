@@ -49,19 +49,19 @@ Notes:
 
 The new zones on "Colors" (and, in fact, all light-control-related tabs) are light grids and "Zones". Grid cell color represent prediction of the final light colors (from-to), based on all zones setting (colors, monitoring, haptics) and selected effect's mode (like "Light info" block before).  
 
-"Zones" block is similar to "Groups" (in fact, your old groups will be present here in case you define some before) for different selections from grids, so you can define a new zone by pressing "+" button and then select a shape from the grid. The left column shows how many physical lights assigned to this zone.  
+"Zones" block is similar to "Groups" (in fact, your old groups will be present here in case you define some before) for different selections from grids, so you can define a new zone by pressing "+" button and then select a shape from the grid. The right column shows how many physical lights assigned to this zone.  
 
 Double-click at zone to edit its name, press "-" button to remove it (but you can have a warning if this zone used at different profiles, and only zone settings will be removed in this case).
 
 Another change here is "Gauge" block. It defines how the zone will react to multi-colors set (now it's supported at Colors, Monitoring and Haptics).  
-"Off" gauge set all lights at the zone to same color (or hardware effect if defined), "Horizontal/Vertical/Diagonal" define the direction of light changes, "Gradient" create a light blending between first and last color through it.
+"Off" gauge set all lights at the zone to same color (or hardware effect if defined), "Horizontal/Vertical/Diagonal" define the direction of color changes, "Gradient" create a color blending between first and last color depends on light position.
 
 Left-Click or Click-and-drag at the grid to add positions (and corresponding lights) to the selected zone, left-click at an already selected position to remove it.  
-"X" button remove all selected positions from zone.
+"X" button remove all selected positions from grid.
 
 The rest is the same as V5, but some notes:
 - You can add lights from multiply grids to one zone, but light positions will be related to both grids, so some mess in gauge/gradient possible.
-- Setting zone to gauge/gradient disable hardware effects ("Actions") for it, but if you have at least 2 actions, it will be used to gauge/gradient fill for zone.
+- Setting zone to gauge/gradient disable hardware effects ("Actions") for it, but if you have at least 2 actions, it will be used for gauge/gradient fill.
 
 ## "Haptics" tab
 
@@ -78,7 +78,7 @@ Then mouse pointer inside the spectrum window, you will see a tool tip with freq
 
 !["Profiles" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-profiles-6.png?raw=true)
 
-Take a look at "Light settings" block. It defines what kind of settings you want to alter (reset or copy from active profile) to selected one.
+Take a look at "Light settings" block. It defines what kind of settings you want to alter (reset or copy from active profile to selected one).
 
 Yes, haptics and ambient settings are not global anymore, but per-profile!
 
@@ -86,7 +86,7 @@ Yes, haptics and ambient settings are not global anymore, but per-profile!
 
 - For settings converted from older (V5) release, there are some rules:
   - Individual light settings converted to zones with the light name
-  - Groups are stayed the same
+  - Groups are converted to same-name zone
   - Ambient and Haptics settings copied both to default profile and to all profiles set to corresponding effect
 - "Detect lights"/"Save lights"/"Load lights" at "Devices and Grids" tab DOES NOT save/load grids settings for now. I'm working on it.
 - Fan monitoring method changed - now fans speed down slower, giving some time to drop temperature.
