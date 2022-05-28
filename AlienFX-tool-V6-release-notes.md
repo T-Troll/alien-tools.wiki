@@ -11,3 +11,36 @@ The rest of UI changed too, to provide functionality grouping (Lights, Fans and 
 ## "Devices and Grids" tab
 
 !["Devices and Grids" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-devices-6.png?raw=true)
+
+Main zone is light grid. It's positional map of lights at the device - so it can be "Front" for desktops, "Back" for monitors, "Front screen", "Rear screen" and "Keyboard" for notebooks and so on.
+
+At first start, only one zone "Main" defined, but you can add new one by pressing "+" button. "-" button removes current grid.  
+Double-click on grid name to rename it as you wish.
+
+Grid sizes are tricky, a bit. Minimal is 3x3, OK for screen panels and monitors, but for keyboards - count your key rows and columns. Some keyboards (like mine) have different key count from row to row, you can use maximal one or, like me, use 2x or 4x from maximal keys in row (this can give you a possibility to define key position more precisely, but with a lot of effort.
+
+Use sliders near the grid to change its size.
+
+Grid represents all assigned lights (in different colors), one of them is selected - it's highlighted at your real device light as well.  
+Right-top ("Light") block provides information about selected light (ID, flags, selection color (both for device and grid, and name - now it's optional).
+
+Light block have some navigational buttons. "|<" select the first light at device (ID 0), ">|" advance to last light presented at this grid, "<" and ">" decrease and increase light ID.  
+"Reset" button removes light name and clean all light assigns from grids (in fact, also remove light mapping completely), so use it if you don't want to control this light anymore.  
+After reset or if light was not assigned to grid or named, light name will show "<not set>". You can just press ">" for next light if this one not used at your device.
+
+You can also left-click at non-selected light at light grid to select it.
+
+Left-click on an empty grid position to assign it to the current light (you can also left-click and drag to select a square zone). Non-empty (assigned to other lights) positions will not be changed. Left-click the already selected position to remove selection (for current light only).  
+Right-click on grid to remove selection from position, even if not assigned to current light.  
+The "X" button at the right-bottom corner of the grid clear it from all lights.
+
+The rest of tab is the same as V5.
+
+Notes:
+- Yes, you can mix lights from different devices at one grid.
+- Yes, one light can be assigned to many grids.
+- Yes, you can resize grid any time, but some light position will be lost in case you decrease the size.
+
+## "Colors" tab
+
+!["Colors" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-colors-6.png?raw=true)
