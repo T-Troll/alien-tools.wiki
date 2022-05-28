@@ -75,3 +75,16 @@ Then mouse pointer inside the spectrum window, you will see a tool tip with freq
 ## "Profiles" tab
 
 !["Profiles" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-profiles-6.png?raw=true)
+
+Take a look at "Light settings" block. It defines what kind of settings you want to alter (reset or copy from active profile) to selected one.
+
+Yes, haptics and ambient settings are not global anymore, but per-profile!
+
+## Other notes and issues
+
+- For settings converted from older (V5) release, there are some rules:
+  - Individual light settings converted to zones with the light name
+  - Groups are stayed the same
+  - Ambient and Haptics settings copied both to default profile and to all profiles set to corresponding effect
+- "Detect lights"/"Save lights"/"Load lights" at "Devices and Grids" tab DOES NOT save/load grids settings for now. I'm working on it.
+- It should be a lot of bugs...
