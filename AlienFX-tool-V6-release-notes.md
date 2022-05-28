@@ -44,3 +44,24 @@ Notes:
 ## "Colors" tab
 
 !["Colors" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-colors-6.png?raw=true)
+
+The new zones on "Colors" (and, in fact, all light-control-related tabs) are light grids and "Zones".
+
+"Zones" block is similar to "Groups" (in fact, your old groups will be present here in case you define some before) for different selections from grids, so you can define a new zone by pressing "+" button and then select a shape from the grid. The left column shows how many physical lights assigned to this zone.  
+
+Double-click at zone to edit its name, press "-" button to remove it (but you can have a warning if this zone used at different profiles, and only zone settings will be removed in this case).
+
+Another change here is "Gauge" block. It defines how the zone will react to multi-colors set (now it's supported at Colors, Monitoring and Haptics).  
+"Off" gauge set all lights at the zone to same color (or hardware effect if defined), "Horizontal/Vertical/Diagonal" define the direction of light changes, "Gradient" create a light blending between first and last color through it.
+
+Left-Click or Click-and-drag at the grid to add positions (and corresponding lights) to the selected zone, left-click at an already selected position to remove it.  
+"X" button remove all selected positions from zone.
+
+The rest is the same as V5, but some notes:
+- You can add lights from multiply grids to one zone, but light positions will be related to both grids, so some mess in gauge/gradient possible.
+- Setting zone to gauge/gradient disable hardware effects ("Actions") for it, but if you have at least 2 actions, it will be used to gauge/gradient fill for zone.
+
+## "Haptics" tab
+
+!["Haptics" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-haptics-6.png?raw=true)
+
