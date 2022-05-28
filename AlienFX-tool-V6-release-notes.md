@@ -19,14 +19,14 @@ Main zone is light grid. It's positional map of lights at the device - so it can
 At first start, only one zone "Main" defined, but you can add new one by pressing "+" button. "-" button removes current grid.  
 Double-click on grid name to rename it as you wish.
 
-Grid sizes are tricky, a bit. Minimal is 3x3, OK for screen panels and monitors, but for keyboards - count your key rows and columns. Some keyboards (like mine) have different key count from row to row, you can use maximal one or, like me, use 2x or 4x from maximal keys in row (this can give you a possibility to define key position more precisely, but with a lot of effort.
+Grid sizes are tricky. Minimal is 3x3, OK for screen panels and monitors, but for keyboards - count your key rows and columns. Some keyboards (like mine) have different key count from row to row, you can use maximal one or, like me, use 2x or 4x from maximal keys in row - this can give you a possibility to define key position more precisely, but with more effort.
 
 Use sliders near the grid to change its size.
 
 Grid represents all assigned lights (in different colors), one of them is selected - it's highlighted at your real device light as well.  
-Right-top ("Light") block provides information about selected light (ID, flags, selection color (both for device and grid, and name - now it's optional).
+Right-top ("Light") block provides information about selected light (ID, flags, selection color (both for device and grid), and name - now it's optional).
 
-Light block have some navigational buttons. "|<" select the first light at device (ID 0), ">|" advance to last light presented at this grid, "<" and ">" decrease and increase light ID.  
+Light block have some navigational buttons. "|<" select the first light assigned at device (the smallest ID), ">|" advance to last light assigned at device (the biggest ID), "<" and ">" decrease and increase light ID (assigned or not).  
 "Reset" button removes light name and clean all light assigns from grids (in fact, also remove light mapping completely), so use it if you don't want to control this light anymore.  
 After reset or if light was not assigned to grid or named, light name will show "<not set>". You can just press ">" for next light if this one not used at your device.
 
@@ -89,4 +89,5 @@ Yes, haptics and ambient settings are not global anymore, but per-profile!
   - Groups are stayed the same
   - Ambient and Haptics settings copied both to default profile and to all profiles set to corresponding effect
 - "Detect lights"/"Save lights"/"Load lights" at "Devices and Grids" tab DOES NOT save/load grids settings for now. I'm working on it.
+- Fan monitoring method changed - now fans speed down slower, giving some time to drop temperature.
 - It should be a lot of bugs...
