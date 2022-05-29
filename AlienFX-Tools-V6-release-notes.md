@@ -29,6 +29,11 @@ Right-top ("Light") block provides information about selected light (ID, flags, 
 Light block have some navigational buttons. "|<" select the first light assigned at device (the smallest ID), ">|" advance to last light assigned at device (the biggest ID), "<" and ">" decrease and increase light ID (assigned or not).  
 "Reset" button removes light name and clean all light assigns from grids (in fact, also remove light mapping completely), so use it if you don't want to control this light anymore.  
 After reset or if the light was not assigned to grid or named before, light name will be "not used". You can just press ">" for next light if this one not used at your device.
+You can use keyboard shortcuts to select light:
+- Shift+Left - previous
+- Shift+Right - next
+- Shift+Home - first
+- Shift+End - last
 
 You can also left-click at non-selected light at light grid to select it.
 
