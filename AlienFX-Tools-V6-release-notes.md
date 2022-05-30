@@ -1,12 +1,13 @@
 # What's new in AlienFX-Tools release 6
 
-**WARNING!** If you plan to migrate from version 5 or earlier, first run `alienfx-conv` from alienfx-tools folder to convert setting to the new format!
+**WARNING!** If you plan to migrate from version 5 or earlier, first run `alienfx-conv` from alienfx-tools folder to convert the settings to the new format!
 
 `AlienFX-GUI` was completely rebuild, about 70% of code is new or rewrote.
 
 Most important, the approach to light control changed.
 
-Instead of light names and per-light configuration, all control related to spatial grid (not only light IDs, but also it's location at device) and the light zones, defined from it. It's way less difficult to define at first start, as well as control. Also, it gives a possibility to create position-related effects (some simple already present, more to come!).
+Instead of light names and per-light configuration, all control related to spatial grid (not only light IDs, but also it's location at device) and the light zones, defined from it. It's way less difficult to define at first start, as well as control. Also, it gives a possibility to create position-related effects (some simple already present, more to come!).  
+So you don't need to set each light individually (you can remove previous settings for it), but create light's zone for situation and set it.
 
 The rest of UI changed too, to provide functionality grouping (Lights, Fans and powers, Profiles, Settings).
 
@@ -93,6 +94,5 @@ Yes, haptics and ambient settings are not global anymore, but per-profile!
   - Individual light settings converted to zones with the light name
   - Groups are converted to same-name zone
   - Ambient and Haptics settings copied both to default profile and to all profiles set to corresponding effect
-- "Detect lights"/"Save lights"/"Load lights" at "Devices and Grids" tab DOES NOT save/load grids settings for now. I'm working on it.
-- Fan monitoring method changed - now fans speed down slower, giving some time to drop temperature.
-- It should be a lot of bugs...
+- Fan monitoring method changed - now fans spin down slower, giving some time to drop temperature.
+
