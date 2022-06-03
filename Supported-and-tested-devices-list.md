@@ -19,17 +19,18 @@ For fan/power control, 6 different protocols are implemented:
 ACPI code|Device Type|Control type|Fan control|Overboost|Power control|GPU control|Device example
 :---|---|---|---|---|---|---|---
 AMW1|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2, Aurora R10-R12(!)
-AMWW|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Dell G-series Intel
+AMWW|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Dell G-series Intel, Alienware m15R6
 AMW3|Notebook|Custom AWCC|Boost|Yes|Yes|No|Dell G5 15, G-series AMD
 AMW1|Desktop|Custom AWCC|Boost|Yes|Yes|No|Alienware Aurora desktops
 WMI2|Desktop|Custom AWCC|Boost|Yes|Unknown|No|Area 51 R4
-AMW0|Notebook|EC r/w|Direct|Yes|No|No|Older Alienware/Dell notebooks, now only 13R2 supported
+AMW0|Notebook|EC r/w|Direct|Yes|No|No|Older Alienware/Dell notebooks, only 13R2 supported for now
 
 Tested devices:
 Type|Name|Tron|Keyboard|Fan|Notes
 :---|---|---|---|---|---
 Notebook|Alienware Area51m-R2|APIv4|APIv5|AMW1|
 Notebook|Alienware m15R3-R5|APIv4|APIv5|AMW1|
+Notebook|Alienware m15R6|APIv4|APIv5|AMWW|Issues under Windows 11
 Notebook|Alienware m15R1-R5|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Alienware m17R1|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Dell G7/G5|APIv4|APIv4|AMW1|
