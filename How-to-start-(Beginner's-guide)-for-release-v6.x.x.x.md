@@ -50,11 +50,11 @@ Now it's time to check lights and set it to the grid.
 Select a device into device list (you can double-click on it to change its name).  
 Take a look at "Light" block at right - it used to define current light parameters and navigate across device lights.  
 Selected light highlighted on grid (if defined) and physical light change color to "Highlight" color (click on it to change it).  
-Use "<" (previous) and ">" (next) buttons to navigate across device lights. Some of them not used, some will change color to the one defined at "Highlight" then selected.  
+Use "<" (previous) and ">" (next) buttons (or use keyboard shortcuts - Shift+Left and Shift+Right) to navigate across device lights. Some of them not used, some will change color to the one defined at "Highlight" then selected.  
 Then you see which physical light change color, assign it to the grid. Left-click on an empty grid cell to assign light to it, click-and-drag to assign it to a square area, click again to clean the grid cell. You can also right-click on the grid cell to remove assignment (even from different light).  
 Optionally, set light name and parameters (power, indicator) of the selected light.  
 You need to continue this process until all lights from the device are assigned to grid.  
-Use "|<" (first) and ">|" (last) buttons to select first/last assigned lights. You can also left-click on an assigned grid cell to select the light it assigned for. "Reset" button remove all light assignments and it's data - it will be not used anymore until you assign it again.
+Use "|<" (first) and ">|" (last) buttons (keyboard shortcuts Shift+Home and Shift+End) to select first/last assigned lights. You can also left-click on an assigned grid cell to select the light it assigned for. "Reset" button remove all light assignments and it's data - it will be not used anymore until you assign it again.
 
 Please, don't forget to press "Save Lights and Grids" button and share your device settings for the community (it will be added to detection database)!
 
@@ -77,6 +77,26 @@ Press "+" button at "Actions" block to add new action (you can also double-click
 Create as many zones as you wish. You can use "Gauge" setting to point how to process zone at some software effects, as well as check "Gradient" to set zone to gradient color between first and last actions.
 
 Well done!
+
+## Fan/Power control setup
+
+Switch to the "Fans and Power" tab. In case you don't enable fan control yet, application ask you about fan system detection. In case detection fail, fail reason will be provided, otherwise you will see "Fans and Power":  
+!["Fans and Power" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-fans-6.png?raw=true)
+
+1. Switch Power Mode to "Manual".
+2. Select temperature sensor you like from left list.
+3. Check the fans it should control into middle fans list (usually first one is CPU fan, second one is GPU for notebooks).
+4. Define boost curve for each of checked fans:
+    1. You can click anywhere inside the fan curve window to add a new point into it (or click on an existing point to drag it to the other position).
+    2. Keep pressing the left mouse button to drag the new point to the desired temperature/boost position.
+    3. You can click right mouse button to any point to remove it.
+5. Continue from point 6 for different sensor/fans combination.
+
+What also good to know about fan control:
+- It's a good idea to check overboost for fans - it will detect possibility and values to run fans over 100% of nominal. Application ask about it at first start, and you can press "Overboost" button any time to repeat it for selected fan. This operation took some minutes, and require no other fan control apps running.
+- Fan boost can only be controlled in Manual Power mode. It will not work (but can be defined/modified) if any other mode selected.
+- Power modes is the same as "Thermal" profiles into AWCC, so you can check (and rename) it according to your system settings.
+- There are system keyboard shortcuts to change Power Mode - CTRL+ALT+0 for manual, CTRL+ALT+1..5 for pre-defined by system.
 
 ## What's next?
 
