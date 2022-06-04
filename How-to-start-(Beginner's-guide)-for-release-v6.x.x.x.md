@@ -56,6 +56,8 @@ Optionally, set light name and parameters (power, indicator) of the selected lig
 You need to continue this process until all lights from the device are assigned to grid.  
 Use "|<" (first) and ">|" (last) buttons to select first/last assigned lights. You can also left-click on an assigned grid cell to select the light it assigned for. "Reset" button remove all light assignments and it's data - it will be not used anymore until you assign it again.
 
+Please, don't forget to press "Save Lights and Grids" button and share your device settings for the community (it will be added to detection database)!
+
 Now let's set some colors and effects!
 
 ### Create zones and assign colors
@@ -63,7 +65,7 @@ Now let's set some colors and effects!
 Switch to "Colors" tab:  
 !["Colors" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-colors-6.png?raw=true)
 
-First, create a Zone (press "+" button at zones block), you can double-click it to change it's name.
+First, create a Zone (press "+" button at zones block), you can double-click at zone name to change it.
 
 Assign lights into zone selecting it from grid (left-click on grid cell or click-and-drag, left-click on selected one to unselect).  
 The number left of the zone name reveal how many physical lights assigned to this zone.
