@@ -33,8 +33,55 @@ The group of the lights you want to control at once. For example, it can be keyb
 
 ## How to start
 
-First, you need to assign physical lights from your gear devices to the grid.  
+First, you need to assign physical lights from your gear devices to the grid.
+
+### Assign lights to grids
 You need to switch to "Devices and Grids" tab:  
 !["Devices and Grids" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-devices-6.png?raw=true)
 
-If you don't have any lights and grids detected, you will see "New device detection" dialogue.
+If you don't have any lights and grids detected, you will see "New device detection" question, answer "Yes" if you want to look up your gear into my database. You will see "Device detection result" dialog. Check all devices corresponding of what you have, then press "OK". In this case, lights and grids will be assigned automatically from database.
+
+If some devices do not present into database (or have no grids into it), you need to assign it manually.
+
+At first start, one default 20x6 grid named "Main" created. You can double-click on grid name to rename it.  
+Define grid size according to your gear layout - for keyboard, you need to count maximal rows and columns across it (don't forget to add one row for power button and one row for touchpad if you have different lights for it), then use sliders near grid to set it to corresponding size. For other parts (screen, front, back, monitor back, etc.) choose grid size according to light's layout and your preferences.
+
+Now it's time to check lights and set it to the grid.  
+Select a device into device list (you can double-click on it to change its name).  
+Take a look at "Light" block at right - it used to define current light parameters and navigate across device lights.  
+Selected light highlighted on grid (if defined) and physical light change color to "Highlight" color (click on it to change it).  
+Use "<" (previous) and ">" (next) buttons to navigate across device lights. Some of them not used, some will change color to the one defined at "Highlight" then selected.  
+Then you see which physical light change color, assign it to the grid. Left-click on an empty grid cell to assign light to it, click-and-drag to assign it to a square area, click again to clean the grid cell. You can also right-click on the grid cell to remove assignment (even from different light).  
+Optionally, set light name and parameters (power, indicator) of the selected light.  
+You need to continue this process until all lights from the device are assigned to grid.  
+Use "|<" (first) and ">|" (last) buttons to select first/last assigned lights. You can also left-click on an assigned grid cell to select the light it assigned for. "Reset" button remove all light assignments and it's data - it will be not used anymore until you assign it again.
+
+Now let's set some colors and effects!
+
+### Create zones and assign colors
+
+Switch to "Colors" tab:  
+!["Colors" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-colors-6.png?raw=true)
+
+First, create a Zone (press "+" button at zones block), you can double-click it to change it's name.
+
+Assign lights into zone selecting it from grid (left-click on grid cell or click-and-drag, left-click on selected one to unselect).  
+The number left of the zone name reveal how many physical lights assigned to this zone.
+
+After you create a zone, assign color to it.  
+Most of the light devices (except per-key RGB keyboards and some other) have hardware effects for lights. Each phase of these effects named "Action".  
+Press "+" button at "Actions" block to add new action (you can also double-click on actions list). Select action type, color and other parameters at "Actions settings" block. Zone lights should change its color to selected parameters immediately.
+
+Create as many zones as you wish. You can use "Gauge" setting to point how to process zone at some software effects, as well as check "Gradient" to set zone to gradient color between first and last actions.
+
+Well done!
+
+## What's next?
+
+You can play with hardware effects, mixing different actions types and settings.
+
+The other big thing is software effects (but keep in mind it will stop hardware effects due to hardware limitation!) - switch to corresponding tab ("Events monitoring", "Ambient", "Haptics"), select zone or create new one and set it up. Effect in action shown at "Software effect" dropdown.
+
+You can use "Profiles" tab for automatization - you can create as many profiles with different light and effect settings as you wish, then switch it manually or according to running/active application(s). You can also assign "Global" (device-wide) hardware effect for devices to support it there.
+
+Experiment, use your creativeness! Good luck!
