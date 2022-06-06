@@ -35,7 +35,7 @@ Notebook|Alienware m15R1-R3|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Alienware m17R1|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Dell G7/G5|APIv4|APIv4|AMW1|
 Notebook|Dell G5SE|APIv4|APIv4|AMWW|
-Notebook|Dell G5 15|APIv4|APIv4|AMW3|
+Notebook|Dell G5 15|APIv4|APIv4|AMW3|G-mode supported
 Notebook|Alienware 17R5|APIv3|APIv3|AMW0|Fan control not tested
 Notebook|Alienware 13R2|APIv2|APIv2|AMW0|
 Notebook|Alienware 15R2|APIv2|APIv2|AMW0|Issues with indicator lights
