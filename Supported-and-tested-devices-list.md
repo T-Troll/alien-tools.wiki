@@ -4,7 +4,7 @@ For light control, 9 different protocols are implemented:
 API version|Interface type|Command size|Bits-per-color|Hardware effects|Power button|Hardware brightness|Hardware on/off|Device example
 :---|---|---|---|---|---|---|---|---
 APIv0|ACPI|4 bytes|8-bit|No|No|No|No|Aurora R7
-APIv1|HID Report|8 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware m11x, m14x, m15x
+APIv1|HID Report|8 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware M11x, M14x, M15x
 APIv2|HID Report|9 bytes|4-bit|2, per-light|Yes|No|Yes|Alienware 13R2, 17R3
 APIv3|HID Report|12 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware 17R5
 APIv4|HID Report|34 bytes|8-bit|7, per-light|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2, Dell G-series
