@@ -30,8 +30,8 @@ Type|Name|Tron|Keyboard|Fan|Notes
 :---|---|---|---|---|---
 Notebook|Alienware Area51m-R2|APIv4|APIv5|AMW1|
 Notebook|Alienware m15R3-R5|APIv4|APIv5|AMW1|
-Notebook|Alienware m15R6|APIv4|APIv5|AMWW|Issues under Windows 11
-Notebook|Alienware m15R1-R5|APIv4|APIv4|AMW1|4-zone keyboard light model
+Notebook|Alienware m15R6|APIv4|APIv5|AMWW|
+Notebook|Alienware m15R1-R3|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Alienware m17R1|APIv4|APIv4|AMW1|4-zone keyboard light model
 Notebook|Dell G7/G5|APIv4|APIv4|AMW1|
 Notebook|Dell G5SE|APIv4|APIv4|AMWW|
@@ -44,6 +44,6 @@ Desktop|Alienware Aurora R7|APIv0|No|AMW1|
 Desktop|Alienware Aurora R10|APIv4|No|AMW1|
 Desktop|Alienware Aurora R12|APIv4|No|AMW1|
 Desktop|Alienware Area 51 R4|Unknown|No|WMI2|Fan updates are slow die to BIOS limitation
-Mouse|Alienware AW610M|APIv7|No|No|In development
-Monitor|Alienware AW3420DW|APIv6|No|No|At early development stage
-Keyboard|Alienware AW768|No|APIv8|No|At early development stage
+Mouse|Alienware AW610M|APIv7|No|No|Lights mask incorrect sometimes
+Monitor|Alienware AW3420DW|APIv6|No|No|In development
+Keyboard|Alienware AW768|No|APIv8|No|In development
