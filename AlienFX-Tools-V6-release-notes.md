@@ -13,7 +13,7 @@ The rest of UI changed too, to provide functionality grouping (Lights, Fans and 
 
 ## "Devices and Grids" tab
 
-!["Devices and Grids" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-devices-6.png?raw=true)
+!["Devices and Grids" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-devices-6.png?raw=true)
 
 Main zone is light grid. It's positional map of lights at the device - so it can be "Front" for desktops, "Back" for monitors, "Front screen", "Rear screen" and "Keyboard" for notebooks and so on.
 
@@ -51,7 +51,7 @@ Notes:
 
 ## "Colors" tab
 
-!["Colors" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-colors-6.png?raw=true)
+!["Colors" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-colors-6.png?raw=true)
 
 The new zones on "Colors" (and, in fact, all light-control-related tabs) are light grids and "Zones". Grid cell color represent prediction of the final light colors (from-to), based on all zones setting (colors, monitoring, haptics) and selected effect's mode (like "Light info" block before).  
 
@@ -71,7 +71,7 @@ The rest is the same as V5, but some notes:
 
 ## "Haptics" tab
 
-!["Haptics" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-haptics-6.png?raw=true)
+!["Haptics" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-haptics-6.png?raw=true)
 
 As well as zones and grids, frequency selection method is changed to graphical here.
 
@@ -82,7 +82,7 @@ Then mouse pointer inside the spectrum window, you will see a tool tip with freq
 
 ## "Profiles" tab
 
-!["Profiles" tab](https://github.com/T-Troll/alienfx-tools/blob/v6concept/Doc/img/gui-profiles-6.png?raw=true)
+!["Profiles" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-profiles-6.png?raw=true)
 
 Take a look at "Light settings" block. It defines what kind of settings you want to alter (reset or copy from active profile to selected one).
 
