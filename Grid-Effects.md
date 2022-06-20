@@ -33,4 +33,8 @@ The direction block is the same as "Gauge" block at "Colors" tab, it defines eff
 "Width" defines how many positions around phase point will be involved into color change.
 
 "Circle" check box enables effect rollback - so after reaching size defined by "Size", it is starting to decrease phase until reach initial state (Not implemented yet).  
-"Zone lights only" - in case this checkbox enabled, only lights including into zone will participate into effect, otherwise all lights defined by zone borders. Example: you have defined a zone with "WASD" lights. Without this check box, QWEASD lights will be involved, but only "WASD" if enabled (Not impemented yet).
+"Zone lights only" - in case this checkbox enabled, only lights including into zone will participate into effect, otherwise all lights defined by zone borders. Example: you have defined a zone with "WASD" lights. Without this check box, QWEASD lights will be involved, but only "WASD" if enabled (Not implemented yet).
+
+## Switching grid effects on and off
+
+"Grid" effect is listed between "Effect mode" combo values at the right-top cornet of the screen. So it can be switched using it, and assigned as profile default at "Profiles" tab as well.
