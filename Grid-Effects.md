@@ -1,6 +1,6 @@
 ## About grid effects
 
-Grid effects is a group of software light effects, operating not with lights only, but also using it position on grid.
+Grid effects is a group of software light effects, operating not with lights only, but also using it position on grid. It's like "Global effect" on some RGB keyboards, but have flexible controls and can reflect some system events.
 
 Each effect have trigger to start, position to start, type, and phase.  
 Then effect triggered, it's starting to change light colors from the trigger point according to direction, increasing it until "size" parameter reached, then stops.
