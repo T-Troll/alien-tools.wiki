@@ -1,0 +1,36 @@
+## About grid effects
+
+Grid effects is a group of software light effects, operating not with lights only, but also using it position on grid.
+
+Each effect have trigger to start, position to start, type, and phase.  
+Then effect triggered, it's starting to change light colors from the trigger point according to direction, increasing it until "size" parameter reached, then stops.
+
+## Operating grid effects
+
+!["Grid effect" tab](https://github.com/T-Troll/alienfx-tools/blob/gridEffects/Doc/img/gui-grideffect.png?raw=true)
+
+At "Grid Effect" tab, selected zone, in general, define not the lights involved into effect, but it's borders on grid. So, create a zone covering all grid for full operation, or use one of the zones to limit effect area to the part of the grid.
+
+Next, you should define trigger - the event which launch effect for this zone. Currently, available triggers are:
+- Off - grid effect disabled for zone
+- Continues - grid effect always start at the beginning point of the zone (depend on its direction)
+- Random - grid effect start at random point inside zone
+- Keyboard - grid effect start from the position of the light with the name same as pressed key (Not implemented yet)
+- Event - grid effect start if one of monitoring event happened (see Event Monitoring tab) (Not implemented yet)
+- Haptics - grid effect start if one of zone haptics level between min and max values (see Haptics tab) (Not implemented yet)
+
+Continues and Random triggers are always on, so effect start again after finished. Other triggers are one-time, so effect stop then finished.
+
+Now effect type:
+- Gradient - lights color are gradient from effect start point to effect phase point, rest of lights keep "from" color (Not implemented yet).
+- Running light - phase point(s) have "to" color, the rest have "from" color.
+- Wave - Lights across phase point have a gradient between "From" and "To" colors based on "Width" parameter (Not implemented yet).
+
+The direction block is the same as "Gauge" block at "Colors" tab, it defines effect phase grow direction and type.
+
+"Speed" is how fast an effect grows (change it phase).  
+"Size" is maximal effect size before stop.  
+"Width" defines how many positions around phase point will be involved into color change.
+
+"Circle" check box enables effect rollback - so after reaching size defined by "Size", it is starting to decrease phase until reach initial state (Not implemented yet).  
+"Zone lights only" - in case this checkbox enabled, only lights including into zone will participate into effect, otherwise all lights defined by zone borders. Example: you have defined a zone with "WASD" lights. Without this check box, QWEASD lights will be involved, but only "WASD" if enabled (Not impemented yet).
