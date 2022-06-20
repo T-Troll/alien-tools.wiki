@@ -38,3 +38,9 @@ The direction block is the same as "Gauge" block at "Colors" tab, it defines eff
 ## Switching grid effects on and off
 
 "Grid" effect is listed between "Effect mode" combo values at the right-top cornet of the screen. So it can be switched using it, and assigned as profile default at "Profiles" tab as well.
+
+## Another limitations
+
+- Yes, you can use more, than one grid effect at a time, assigned to different zones. But in case zones share the same lights, final color can be weird.
+- No, you can't use more, than one grid in effect. Grid defined by first zone light.
+- Grid effect provide massive light updates, so it loads hardware quite high. I'm working to decrease loading, but it will be anyway.
