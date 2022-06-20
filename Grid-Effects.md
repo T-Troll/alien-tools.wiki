@@ -37,7 +37,7 @@ The direction block is the same as "Gauge" block at "Colors" tab, it defines eff
 
 ## Switching grid effects on and off
 
-"Grid" effect is listed between "Effect mode" combo values at the right-top cornet of the screen. So it can be switched using it, and assigned as profile default at "Profiles" tab as well.
+"Grid" effect is listed between "Effect mode" combo values at the right-top corner of the screen. So it can be switched using it, and assigned as profile default at "Profiles" tab as well.
 
 ## Another limitations
 
