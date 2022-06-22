@@ -29,7 +29,7 @@ represented as:
 The group of the lights you want to control at once. For example, it can be keyboard row/column, WASD keys, cursor keys... And individual light (like power button) as well. Zones defined from light positions at the grid(s).
 
 "Keyboard center-left" zone selected at this screenshot:  
-!["Center-left" zone](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-colors-6.png?raw=true)
+!["Center-left" zone](https://github.com/T-Troll/alienfx-tools/blob/gridEffects/Doc/img/gui-colors-6.png?raw=true)
 
 ## How to start
 
