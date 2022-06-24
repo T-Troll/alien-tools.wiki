@@ -15,16 +15,17 @@ Next, you should define trigger - the event which launch effect for this zone. C
 - Off - grid effect disabled for zone
 - Continues - grid effect always start at the beginning point of the zone (depend on its direction)
 - Random - grid effect start at random point inside zone
-- Keyboard - grid effect start from the position of the light with the name same as pressed key (Not implemented yet)
+- Keyboard - grid effect start from the position of the light with the name same as pressed key.
 - Event - grid effect start if one of monitoring event happened (see Event Monitoring tab) (Not implemented yet)
 - Haptics - grid effect start if one of zone haptics level between min and max values (see Haptics tab) (Not implemented yet)
 
-Continues and Random triggers are always on, so effect start again after finished. Other triggers are one-time, so effect stop then finished.
+Continues and Random triggers are always on, so effect start again after finished. Other triggers are one-time, so effect stop then finished.  
+For Keyboard trigger, light names should be the same as key name (please use caps letters, "A" right, "a" not), and common English other key names from the capital (f.e. "Space", "Esc").
 
 Now effect type:
-- Gradient - lights color are gradient from effect start point to effect phase point, rest of lights keep "from" color (Not implemented yet).
+- Gradient - lights color are gradient from effect start point to effect phase point, rest of lights keep "from" color (now work as inverse "Wave", to be finished).
 - Running light - phase point(s) have "to" color, the rest have "from" color.
-- Wave - Lights across phase point have a gradient between "From" and "To" colors based on "Width" parameter (Not implemented yet).
+- Wave - Lights across phase point have a gradient between "From" and "To" colors based on "Width" parameter.
 
 The direction block is the same as "Gauge" block at "Colors" tab, it defines effect phase grow direction and type.
 
