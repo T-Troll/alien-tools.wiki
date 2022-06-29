@@ -107,8 +107,8 @@ What also good to know about fan control:
 
 You can play with hardware effects, mixing different actions types and settings.
 
-The other big thing is software effects (but keep in mind it will stop hardware effects due to hardware limitation!) - switch to corresponding tab ("Events monitoring", "Ambient", "Haptics"), select zone or create new one and set it up. Effect in action shown at "Software effect" dropdown.
+The other big thing is software effects (but keep in mind it will stop hardware effects due to hardware limitation!) - switch to corresponding tab ("Events monitoring", "Ambient", "Haptics", "Grid effects"), select zone or create new one and set it up. Effect in action shown at "Software effect" dropdown.
 
-You can use "Profiles" tab for automatization - you can create as many profiles with different light and effect settings as you wish, then switch it manually or according to running/active application(s). You can also assign "Global" (device-wide) hardware effect for devices supporting it there.
+You can use "Profiles" tab for automatization - you can create as many profiles with different light and effect settings as you wish, then switch it manually or according to running/active application(s), power state and even function key pressed. You can also assign "Global" (device-wide) hardware effect for devices supporting it there.
 
 Experiment, use your creativeness! Good luck!
