@@ -39,7 +39,7 @@ First, you need to assign physical lights from your gear devices to the grid.
 You need to switch to "Devices and Grids" tab:  
 !["Devices and Grids" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-devices-6.png?raw=true)
 
-If you don't have any lights and grids detected, you will see "New device detection" question, answer "Yes" if you want to look up your gear into my database. You will see "Device detection result" dialog. Check all devices corresponding of what you have, then press "OK". In this case, lights and grids will be assigned automatically from database.
+If you don't have any lights and grids detected, you will see "New device detection" question, answer "Yes" if you want to look up your gear into my database. You will see "Device detection result" dialog. Check all devices corresponding of what you have (but i not recommend use "similar" models, light IDs vary from model to model!), then press "OK". In this case, lights and grids will be assigned automatically from database.
 
 If some devices do not present into database (or have no grids into it), you need to assign it manually.
 
@@ -50,9 +50,13 @@ Now it's time to check lights and set it to the grid.
 Select a device into device list (you can double-click on it to change its name).  
 Take a look at "Light" block at right - it used to define current light parameters and navigate across device lights.  
 Selected light highlighted on grid (if defined) and physical light change color to "Highlight" color (click on it to change it).  
-Use "<" (previous) and ">" (next) buttons (or use keyboard shortcuts - Shift+Left and Shift+Right) to navigate across device lights. Some of them not used, some will change color to the one defined at "Highlight" then selected.  
-Then you see which physical light change color, assign it to the grid. Left-click on an empty grid cell to assign light to it, click-and-drag to assign it to a square area, click again to clean the grid cell. You can also right-click on the grid cell to remove assignment (even from different light).  
-Optionally, set light name and parameters (power, indicator) of the selected light.  
+Use "<" (previous) and ">" (next) buttons (or use keyboard shortcut - Shift+Left and Shift+Right) to navigate across device lights. Some of them not used, some will change color to the one defined at "Highlight" then selected.
+
+So your task now is navigating trough lights and check if any physical light change it's color (please keep in mind - hardware power button does not change it completely, but blink between its color and "Highlight" color instead).
+
+Then you detect it does, assign it to the grid. Left-click on an empty grid cell to assign light to this position, click-and-drag to assign it to a square area, click again to clean the grid cell. You can also right-click on the grid cell to remove assignment (even from different light).  
+Optionally, set light name and parameters (power, indicator) of the selected light.
+
 You need to continue this process until all lights from the device are assigned to grid.  
 Use "|<" (first) and ">|" (last) buttons (keyboard shortcuts Shift+Home and Shift+End) to select first/last assigned lights. You can also left-click on an assigned grid cell to select the light it assigned for. "Reset" button remove all light assignments and it's data - it will be not used anymore until you assign it again.
 
