@@ -91,10 +91,11 @@ Switch to the "Fans and Power" tab. In case you don't enable fan control yet, ap
 2. Select temperature sensor you like from left list.
 3. Check the fans it should control into middle fans list (usually first one is CPU fan, second one is GPU for notebooks).
 4. Define boost curve for each of checked fans:
-    1. You can click anywhere inside the fan curve window to add a new point into it (or click on an existing point to drag it to the other position).
-    2. Keep pressing the left mouse button to drag the new point to the desired temperature/boost position.
-    3. You can click right mouse button to any point to remove it.
-5. Continue from point 6 for different sensor/fans combination.
+   1. Select fan.
+   2. Click anywhere inside the fan curve window to add a new point (or click on an existing point to drag it to the other position).
+   3. Keep pressing the left mouse button and drag it to the desired temperature/boost position.
+   4. You can click the right mouse button at any point to remove it.
+5. Continue from point 2 for different sensor/fans combination.
 
 What also good to know about fan control:
 - It's a good idea to check overboost for fans - it will detect possibility and values to run fans over 100% of nominal. Application ask about it at first start, and you can press "Overboost" button any time to repeat it for selected fan. This operation took some minutes, and require no other fan control apps running.
