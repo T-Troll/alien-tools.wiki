@@ -12,12 +12,12 @@ Then effect triggered, it's starting to change light colors from the trigger poi
 At "Grid Effect" tab, selected zone, in general, define not the lights involved into effect, but it's borders on grid. So, create a zone covering all grid for full operation, or use one of the zones to limit effect area to the part of the grid.
 
 Next, you should define trigger - the event which launch effect for this zone. Currently, available triggers are:
-- Off - grid effect disabled for zone
-- Continues - grid effect always start at the beginning point of the zone (depend on its direction)
-- Random - grid effect start at random point inside zone
+- Off - grid effect disabled for zone.
+- Continues - grid effect always start at the beginning point of the zone (depend on its direction).
+- Random - grid effect start at random point inside zone.
 - Keyboard - grid effect start from the position of the light with the name same as pressed key.
-- Event - grid effect start if one of monitoring event happened (see Event Monitoring tab) (Not implemented yet)
-- Haptics - grid effect start if one of zone haptics level between min and max values (see Haptics tab) (Not implemented yet)
+- Event - grid effect start if one of monitoring event happened (see Event Monitoring tab).
+- Haptics - grid effect start if one of zone haptics level between min and max values (see Haptics tab) (Not implemented yet).
 
 Continues and Random triggers are always on, so effect start again after finished. Other triggers are one-time, so effect stop then finished.  
 For Keyboard trigger, light names should be the same as key name (please use caps letters, "A" right, "a" not), and common English other key names from the capital (f.e. "Space", "Esc").
