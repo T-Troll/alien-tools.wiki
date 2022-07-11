@@ -44,7 +44,7 @@ Notebook|Alienware M14x|APIv1|APIv1|No|
 Desktop|Alienware Aurora R7|APIv0|No|AMW1|
 Desktop|Alienware Aurora R10|APIv4|No|AMW1|
 Desktop|Alienware Aurora R12|APIv4|No|AMW1|
-Desktop|Alienware Area 51 R4|Unknown|No|WMI2|Fan updates are slow die to BIOS limitation
+Desktop|Alienware Area 51 R4|Unknown|No|WMI2|Fan updates are slow due to BIOS limitation
 Mouse|Alienware AW610M|APIv7|No|No|Lights mask incorrect sometimes
 Monitor|Alienware AW3420DW|APIv6|No|No|In development
 Keyboard|Alienware AW768|No|APIv8|No|In development
