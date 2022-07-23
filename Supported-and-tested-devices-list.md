@@ -11,8 +11,8 @@ APIv4|HID Report|34 bytes|8-bit|7, per-light|Yes|Yes|Yes|Alienware m15/m17, x15/
 APIv5|HID Feature|64 bytes|8-bit|9, global|No|Yes|Yes|Devices with per-key RGB keyboard
 APIv6|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware monitors (Under development)
 APIv7|USB Interrupt|65 bytes|8-bit|6, per-light|No|Yes|Yes|Alienware mouses
-APIv8|HID Feature/USB Interrupt|65 bytes|8-bit|(not supported yet)|No|Unknown|Unknown|Alienware AW768 keyboard (Obsolete)
-APIv9|HID Feature/USB Interrupt|65 bytes|8-bit|Yes|No|Yes|Yes|Alienware AW410k
+APIv8|HID Feature/USB Interrupt|65 bytes|8-bit|(not supported yet)|No|Unknown|Unknown|Alienware AW768 (dropped)
+APIv9|HID Feature/USB Interrupt|65 bytes|8-bit|5 per-light, 4 global|No|Yes|Yes|Alienware AW410k
 
 External monitors and external keyboards are under development and can not work correctly.
 
@@ -48,4 +48,4 @@ Desktop|Alienware Area 51 R4|Unknown|No|WMI2|Fan updates are slow due to BIOS li
 Mouse|Alienware AW610M|APIv7|No|No|Lights mask incorrect sometimes
 Monitor|Alienware AW3420DW|APIv6|No|No|In development
 Keyboard|Alienware AW768|No|APIv8|No|In development
-Keyboard|Alienware AW410k|No|APIv9|No|Basic functions for now
+Keyboard|Alienware AW410k|No|APIv9|No|No global effects yet
