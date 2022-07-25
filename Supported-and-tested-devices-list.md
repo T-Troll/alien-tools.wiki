@@ -1,6 +1,6 @@
 AlienFX-tools support virtually any Alienware and Dell G-series devices.
 
-For light control, 9 different protocols are implemented:
+For light control, 10 different protocols are implemented:
 API version|Interface type|Command size|Bits-per-color|Hardware effects|Power button|Hardware brightness|Hardware on/off|Device example
 :---|---|---|---|---|---|---|---|---
 APIv0|ACPI|4 bytes|8-bit|No|No|No|No|Aurora R7
@@ -12,7 +12,7 @@ APIv5|HID Feature|64 bytes|8-bit|9, global|No|Yes|Yes|Devices with per-key RGB k
 APIv6|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware monitors (Under development)
 APIv7|USB Interrupt|65 bytes|8-bit|6, per-light|No|Yes|Yes|Alienware mouses
 APIv8|HID Feature/USB Interrupt|65 bytes|8-bit|(not supported yet)|No|Unknown|Unknown|Alienware AW768 (dropped)
-APIv9|HID Feature/USB Interrupt|65 bytes|8-bit|5 per-light, 4 global|No|Yes|Yes|Alienware AW410k
+APIv9|HID Feature/USB Interrupt|65 bytes|8-bit|5 per-light, 8 global, 4 modes|No|Yes|Yes|Alienware AW410k
 
 External monitors and external keyboards are under development and can not work correctly.
 
