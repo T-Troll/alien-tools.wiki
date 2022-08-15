@@ -1,6 +1,6 @@
 AlienFX-tools support virtually any Alienware and Dell G-series devices.
 
-For light control, 10 different protocols are implemented:
+## For light control, 10 different protocols are implemented:
 API version|Interface type|Command size|Bits-per-color|Hardware effects|Power button|Hardware brightness|Hardware on/off|Device example
 :---|---|---|---|---|---|---|---|---
 APIv0|ACPI|4 bytes|8-bit|No|No|No|No|Aurora R7
@@ -16,13 +16,14 @@ APIv9|HID Feature/USB Interrupt|65 bytes|8-bit|5 per-light, 8 global, 4 modes|No
 
 External monitors and external keyboards are under development and can not work correctly.
 
-### Important!
+## Important!
 
 For version 7.0.0 and later, there are no more fan API version - any BIOS with Alienware control functions supported!  
 But it can have different capabilities (run `alienfan-cli` to check supported functions).
 
 Information below provided for compatibility only:  
-For fan/power control, 6 different protocols are implemented:
+
+## For fan/power control, 6 different protocols are implemented:
 ACPI code|Device Type|Control type|Fan control|Overboost|Power control|GPU control|Device example
 :---|---|---|---|---|---|---|---
 AMW1|Notebook|Custom AWCC|Boost|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2, Aurora R10-R12(!)
@@ -32,7 +33,7 @@ AMW1|Desktop|Custom AWCC|Boost|Yes|Yes|No|Alienware Aurora desktops
 WMI2|Desktop|Custom AWCC|Boost|Yes|Unknown|No|Area 51 R4
 AMW0|Notebook|EC r/w|Direct|Yes|No|No|Older Alienware/Dell notebooks, only 13R2 supported for now
 
-Tested devices:
+## Tested devices:
 Type|Name|Tron|Keyboard|Fan|Notes
 :---|---|---|---|---|---
 Notebook|Alienware Area51m-R2|APIv4|APIv5|AMW1|
