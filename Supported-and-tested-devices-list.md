@@ -16,6 +16,12 @@ APIv9|HID Feature/USB Interrupt|65 bytes|8-bit|5 per-light, 8 global, 4 modes|No
 
 External monitors and external keyboards are under development and can not work correctly.
 
+### Important!
+
+For version 7.0.0 and later, there are no more fan API version - any BIOS with Alienware control functions supported!  
+But it can have different capabilities (run `alienfan-cli` to check supported functions).
+
+Information below provided for compatibility only:  
 For fan/power control, 6 different protocols are implemented:
 ACPI code|Device Type|Control type|Fan control|Overboost|Power control|GPU control|Device example
 :---|---|---|---|---|---|---|---
