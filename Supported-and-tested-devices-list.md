@@ -17,10 +17,10 @@ External monitors and external keyboards are under development and can not work 
 
 ## Important!
 
-For version 7.0.0 and later, there are no more fans API version - any BIOS with Alienware control functions supported!  
+Starting from version 7.0.0, there are no more fans API version - any BIOS with Alienware control functions supported!  
 But it can have different capabilities (run `alienfan-cli` to check supported functions).
 
-Information below provided for compatibility only:  
+Information below provided for compatibility:  
 
 ## For fan/power control, 6 different protocols are implemented:
 ACPI code|Device Type|Control type|Fan control|Overboost|Power control|GPU control|Device example
