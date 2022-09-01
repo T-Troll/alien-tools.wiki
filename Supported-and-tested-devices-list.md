@@ -55,5 +55,5 @@ Desktop|Alienware Area 51 R4|Unknown|No|WMI2|Fan updates are slow due to BIOS li
 Mouse|Alienware AW610M|APIv7|No|No|Lights mask incorrect sometimes
 Monitor|Alienware AW3420DW|APIv6|No|No|In development
 Monitor|Alienware AW3423DW|APIv6|No|No|In development
-Keyboard|Alienware AW768|No|APIv8|No|In development
-Keyboard|Alienware AW410k|No|APIv9|No|No global effects yet
+Keyboard|Alienware AW768|No|APIv8|No|
+Keyboard|Alienware AW410k|No|APIv8|No|
