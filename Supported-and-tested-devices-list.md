@@ -7,7 +7,7 @@ APIv0|ACPI|4 bytes|8-bit|No|No|No|No|Aurora R7
 APIv1|HID Report|8 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware M11x, M14x, M15x
 APIv2|HID Report|9 bytes|4-bit|2, per-light|Yes|No|Yes|Alienware 13R2, 17R3
 APIv3|HID Report|12 bytes|8-bit|2, per-light|Yes|No|Yes|Alienware 17R5
-APIv4|HID Report|34 bytes|8-bit|7, per-light|Yes|Yes|Yes|Alienware m15/m17, x15/x17, Area51mR2, Dell G-series
+APIv4|HID Report|34 bytes|8-bit|7, per-light|Yes|Yes|Yes|Alienware m-series, x-series, Aurora R10+, Dell G-series
 APIv5|HID Feature|64 bytes|8-bit|9, global|No|Yes|Yes|Devices with per-key RGB keyboard
 APIv6|USB Interrupt|65 bytes|8-bit|2, (not supported yet)|No|Yes|Yes|Alienware monitors
 APIv7|USB Interrupt|65 bytes|8-bit|6, per-light|No|Yes|Yes|Alienware mouses
