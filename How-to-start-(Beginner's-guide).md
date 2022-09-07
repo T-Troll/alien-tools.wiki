@@ -39,7 +39,7 @@ First, you need to assign physical lights from your gear devices to the grid.
 You need to switch to "Devices and Grids" tab:  
 !["Devices and Grids" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-devices-6.png?raw=true)
 
-If you don't have any lights and grids detected, you will see "New device detection" question, answer "Yes" if you want to look up your gear into my database. You will see "Device detection result" dialog. Check all devices corresponding of what you have (but i not recommend use "similar" models, light IDs vary from model to model!), then press "OK". In this case, lights and grids will be assigned automatically from database.
+You have no lights and grids defined yet, so you can press "Detect Devices" button if you want to look up your gear into my database. You will see "Device detection result" dialog. Check all devices corresponding of what you have (do not use "similar" models, light IDs vary from model to model!), then press "Apply selected". Lights and grids for selected devices will be assigned automatically from the database.
 
 If some devices do not present into database (or have no grids into it), you need to assign it manually.
 
