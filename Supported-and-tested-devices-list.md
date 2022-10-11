@@ -13,8 +13,6 @@ APIv6|USB Interrupt|65 bytes|8-bit|4, per-light|No|Yes|No|Alienware monitors
 APIv7|USB Interrupt|65 bytes|8-bit|6, per-light|No|Yes|Yes|Alienware mouses
 APIv8|HID Feature/USB Interrupt|65 bytes|8-bit|5 per-light, 8 global, 4 modes|No|Yes|Yes|Alienware AW768, AW410k
 
-External monitors and external keyboards are under development and can not work correctly.
-
 ## Important!
 
 Starting from version 7.0.0, there are no more fans API version - any BIOS with Alienware control functions supported!  
