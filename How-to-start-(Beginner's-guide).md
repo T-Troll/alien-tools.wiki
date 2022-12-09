@@ -35,7 +35,7 @@ The group of the lights you want to control at once. For example, it can be keyb
 
 First, you need to assign physical lights from your gear devices to the grid.
 
-### Assign lights to grids
+### Assign lights and set it into grid
 You need to switch to "Devices and Grids" tab:  
 !["Devices and Grids" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-devices-6.png?raw=true)
 
@@ -43,22 +43,25 @@ You will see hardware devices present into the system at the left-top list. But 
 
 If some devices do not present into database (or have no grids into it), you need to assign it manually.
 
+Decide do you will use grids or not - it will be needed for spatial effects like gauges and grid effect. In case you have the low number of lights (like on desktops and mouses) and will not use light position - you can skip grid creation and define lights by name only.
+
 At first start, one default 20x6 grid named "Main" created. You can double-click on grid name to rename it.  
 Define grid size according to your gear layout - for keyboard, you need to count maximal rows and columns across it (don't forget to add one row for power button and one row for touchpad if you have different lights for it), then use sliders near grid to set it to corresponding size. For other parts (screen, front, back, monitor back, etc.) choose grid size according to light's layout and your preferences.
 
 Now it's time to check lights and set it to the grid.  
 Select a device into device list (you can double-click on it to change its name).  
-Take a look at "Light" block at right - it used to define current light parameters and navigate across device lights.  
+Take a look at "Lights" block at right - it used to define current light parameters and navigate across device lights.  
 Selected light highlighted on grid (if defined) and physical light change color to "Highlight" color (click on it to change it).  
 Use "<" (previous) and ">" (next) buttons (or use keyboard shortcut - Shift+Left and Shift+Right) to navigate across device lights. Some of them not used, some will change color to the one defined at "Highlight" then selected.
 
 So your task now is navigating trough lights and check if any physical light change it's color (please keep in mind - hardware power button does not change it completely, but blink between its color and "Highlight" color instead).
 
-Then you detect it does, assign it to the grid. Left-click on an empty grid cell to assign light to this position, click-and-drag to assign it to a square area, click again to clean the grid cell. You can also right-click on the grid cell to remove assignment (even from different light).  
-Optionally, set light name and parameters (power, indicator) of the selected light.
+Then you detect it does, assign it to the grid or set its name for future use.  
+In case you set it to grid, left-click on an empty grid cell to assign light to this position, click-and-drag to assign it to a square area, click again to clean the grid cell. You can also right-click on the grid cell to remove assignment (even from different light).  
+Optionally, set light name and parameters (power, indicator) of the selected light, or change its name into top-right name field if you don't need grid assignment.
 
 You need to continue this process until all lights from the device are assigned to grid.  
-Use "|<" (first) and ">|" (last) buttons (keyboard shortcuts Shift+Home and Shift+End) to select first/last assigned lights. You can also left-click on an assigned grid cell to select the light it assigned for. "Reset" button remove all light assignments and it's data - it will be not used anymore until you assign it again.
+Use "|<" (first) and ">|" (last) buttons (keyboard shortcuts Shift+Home and Shift+End) to select first/last assigned lights. You can also left-click on an assigned grid cell to select the light it assigned for. "Reset" button remove all current light assignments and it's data - it will be not used anymore until you assign it again.
 
 Please, don't forget to press "Save Lights and Grids" button and share your device settings for the community (it will be added to detection database)!
 
@@ -71,14 +74,14 @@ Switch to "Colors" tab:
 
 First, create a Zone (press "+" button at zones block), you can double-click at zone name to change it.
 
-Assign lights into zone selecting it from grid (left-click on grid cell or click-and-drag, left-click on selected one to unselect).  
+Assign lights into zone selecting it from grid (left-click on grid cell or click-and-drag, left-click on selected one to unselect) or by pressing "Select from list" button, then select it from global lights list appears.  
 The number left of the zone name reveal how many physical lights assigned to this zone.
 
-After you create a zone, assign color to it.  
-Most of the light devices (except per-key RGB keyboards and some other) have hardware effects for lights. Each phase of these effects named "Action".  
+After you create a zone, assign color or effect into it.  
+For colors, most of the light devices (except per-key RGB keyboards and some desktops) have hardware effects for lights. Each phase of these effects named "Action".  
 Press "+" button at "Actions" block to add new action (you can also double-click on actions list). Select action type, color and other parameters at "Actions settings" block. Zone lights should change its color to selected parameters immediately.
 
-Create as many zones as you wish. You can use "Gauge" setting to point how to process zone at some software effects, as well as check "Gradient" to set zone to gradient color between first and last actions.
+Create as many zones as you wish. You can use "Gauge" setting (but it will not work if lights not assigned to grid) to point how to process zone at some software effects.
 
 Well done!
 
