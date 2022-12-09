@@ -29,7 +29,7 @@ represented as:
 The group of the lights you want to control at once. For example, it can be keyboard row/column, WASD keys, cursor keys... And individual light (like power button) as well. Zones defined from light positions at the grid(s).
 
 "WASD" keys zone selected at this screenshot:  
-!["WASD" zone](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-zonesel.png?raw=true)
+!["WASD" zone](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui_zonesel.png?raw=true)
 
 ## How to start
 
