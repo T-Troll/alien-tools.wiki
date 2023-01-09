@@ -55,4 +55,4 @@ Monitor|Alienware AW3420DW|APIv6|No|No|In development
 Monitor|Alienware AW3423DW|APIv6|No|No|In development
 Keyboard|Alienware AW768|No|APIv8|No|
 Keyboard|Alienware AW410k|No|APIv8|No|
-Desktop|Alienware Aurora R14|APIv4|No|From 7.10.3 - it requires input data cleanup
+Desktop|Alienware Aurora R14|APIv4|No|AMW1|From 7.10.3 - it requires input data cleanup
