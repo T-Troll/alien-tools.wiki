@@ -51,8 +51,8 @@ Desktop|Alienware Aurora R10|APIv4|No|AMW1|
 Desktop|Alienware Aurora R12|APIv4|No|AMW1|
 Desktop|Alienware Area 51 R4|Unknown|No|WMI2|Fan updates are slow due to BIOS limitation
 Mouse|Alienware AW610M|APIv7|No|No|Lights mask incorrect sometimes
-Monitor|Alienware AW3420DW|APIv6|No|No|In development
-Monitor|Alienware AW3423DW|APIv6|No|No|In development
-Keyboard|Alienware AW768|No|APIv8|No|
+Monitor|Alienware AW3420DW|APIv6|No|No|
+Monitor|Alienware AW3423DW|APIv6|No|No|
+Keyboard|Alienware AW768|No|APIv8|No|Still have beta support
 Keyboard|Alienware AW410k|No|APIv8|No|
 Desktop|Alienware Aurora R14|APIv4|No|AMW1|From 7.10.3 - it requires input data cleanup
