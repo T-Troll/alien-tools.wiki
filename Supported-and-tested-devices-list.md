@@ -55,4 +55,6 @@ Monitor|Alienware AW3420DW|APIv6|No|No|
 Monitor|Alienware AW3423DW|APIv6|No|No|
 Keyboard|Alienware AW768|No|APIv8|No|Still have beta support
 Keyboard|Alienware AW410k|No|APIv8|No|
+Notebook|Alienware x15R2|APIv5|APIv5|AMW1|
+Notebook|Alienware m17R3|APIv4|APIv5|AMW1|Light mapping from Area-51mR2, not from m15R3
 Desktop|Alienware Aurora R14|APIv4|No|AMW1|From 7.10.3 - it requires input data cleanup
