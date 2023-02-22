@@ -121,7 +121,7 @@ After you create a zone, assign color or effect into it.
 For colors, most of the light devices (except per-key RGB keyboards and some desktops) have hardware effects for lights. Each phase of these effects named "Action".  
 Press "+" button at "Actions" block to add new action (you can also double-click on actions list). Select action type, color and other parameters at "Actions settings" block. Zone lights should change its color to selected parameters immediately.
 
-For adding effect, switch to corresponding tab, process is different for different effects.
+For adding software effect to zone, switch to corresponding tab, process is different for different effects.
 
 Create as many zones as you wish. You can use "Gauge" setting (but it will not work if lights not assigned to grid) to point how to process zone lights position for some software effects.
 
@@ -130,23 +130,29 @@ Well done!
 ## Fan/Power control setup
 
 Check you have "Fans and Power" tab - it will not visible in case fan control not supported at you device. Switch to it:  
+
 !["Fans and Power" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-fans-6.png?raw=true)
 
-1. Switch Power Mode to "Manual".
-2. Select temperature sensor you like from left list.
-3. Check the fans it should control into middle fans list (usually first one is CPU fan, second one is GPU for notebooks).
-4. Define boost curve for each of checked fans:
+Good to know:
+- Fans can only be user-controlled in "Manual" power mode. All other modes block manual control, and fans will be controlled by BIOS settings.
+- Fan control is INDIRECT, not direct. So you can't define exact fan RPMs, but give BIOS a hint to increase it based on sensor temperature.
+- Different Power modes (it's similar to "Thermal profiles" into AWCC) have different fan profiles and CPU/GPU power limits - you can check it using something like HWINFO.
+
+Manual fan control is sensor-based, so you need to define how fan will react on sensor temperature:
+1. Select sensor you want to use for fan control from left list.
+2. From the fan list into middle, check fan(s) it should control.
+3. Define boost curve (reaction) for each of checked fans:
    1. Select fan.
    2. Click anywhere inside the fan curve window to add a new point (or click on an existing point to drag it to the other position).
    3. Keep pressing the left mouse button and drag it to the desired temperature/boost position.
    4. You can click the right mouse button at any point to remove it.
-5. Continue from point 2 for different sensor/fans combination.
+5. Repeat for different sensor/fans combination.
 
 What also good to know about fan control:
-- It's a good idea to check overboost for fans - it will detect possibility and values to run fans over 100% of nominal. Application ask about it at first start, and you can press "Overboost" button any time to repeat it for selected fan. This operation took some minutes, and require no other fan control apps running.
-- Fan boost can only be controlled in Manual Power mode. It will not work (but can be defined/modified) if any other mode selected.
-- Power modes is the same as "Thermal" profiles into AWCC, so you can check (and rename) it according to your system settings.
-- There are system keyboard shortcuts to change Power Mode - CTRL+ALT+0 for manual, CTRL+ALT+1..5 for pre-defined by system.
+- Cooling system are joined at modern notebooks. It's a good idea to set, for example, both CPU and GPU fans for CPU cooling, but with different rate.
+- Setting boost over zero prevent fan stop, even if BIOS can do it. Set it to 0 if you want to tell BIOS stop the fan (but BIOS can decide to keep it running for some hardware/temperature).
+- It's a good idea to check max. boost for fans - it will detect possibility and values to run fans over 100% of nominal. For doing this, Press "Check Max. boost" button. This operation took some minutes, and require no other fan control apps running.
+- There are system keyboard shortcuts to change Power Mode - CTRL+ALT+0 for manual, CTRL+ALT+1..N for pre-defined by system.
 
 ## What's next?
 
