@@ -4,7 +4,16 @@ This document is the beginner's guide, helping to start using `AlienFX-GUI` from
 
 ## Light control concept
 
-Starting from release v6, `AlienFX-GUI` using "Grid&Zones" light control concept, instead of per-light control into previous releases.
+Starting from release v6, `AlienFX-GUI` using "Grid&Zones" light control concept, instead of per-light control only into previous releases.
+
+### What is the Zone?
+
+The group of the lights you want to control at once. For example, it can be keyboard row/column, WASD keys, cursor keys... And individual light (like power button) as well. Zones defined from light positions at the grid(s).
+
+"WASD" keys zone selected at this screenshot:  
+!["WASD" zone](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui_zonesel.png?raw=true)
+
+Zone is not only group different lights, but also give a hint how to threat it's positions on the grid - use "Gauge" block to define it.
 
 ### What is the Grid?
 
@@ -12,7 +21,7 @@ Grid define the position of the lights into one of your gear surface.
 For example, keyboard surface looking like this (Alienware m15R1):  
 ![m15R1 keyboard](https://www.notebookcheck.net/fileadmin/_processed_/e/1/csm_MG_3626_0e33011dfd.jpg)
 
-represented as a grid like this (it has 4-zone keyboard light, not per-key):  
+represented as a grid like this (it has 4-zone keyboard lights, not per-key):  
 !["Keyboard Grid"](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui_grid_keys.png?raw=true)
 
 Each keyboard key assigned to at least one grid cell (well... 2 cells in this case), and it's position the same as at a real keyboard.  
@@ -24,50 +33,81 @@ Your gear can have more, then one grid. For example, for notebooks, the back of 
 represented as:  
 !["Screen Grid"](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui_grid_screen.png?raw=true)
 
-### What is the Zone?
+Good to know:
+- Yes, you can mix lights from different devices at one grid
+- Yes, you can set light to more, then one grid - but this is not reccomended for Grid effects - they can only use one grid in operation.
+- Yes, you can have lights not assigned to any grid.
 
-The group of the lights you want to control at once. For example, it can be keyboard row/column, WASD keys, cursor keys... And individual light (like power button) as well. Zones defined from light positions at the grid(s).
+### Do i need a light grid?
 
-"WASD" keys zone selected at this screenshot:  
-!["WASD" zone](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui_zonesel.png?raw=true)
+You can continue using per-light approach, if you don't have so much lights (f.e. for desktop or monitor) or don't plan to use spatial light connection (like gauge indicators and grid effects). In this case, you don't need to set up the lights on the grid (but still need one empty grid).
 
-## How to start
+### How to define grid size?
 
-First, you need to assign physical lights from your gear devices to the grid.
+Count how much lights (buttons in case of RGB keyboard) you have at longer row or column. Add one row/column for power button if present, as well as one row for touchpad (in case it has light).
 
-### Assign lights and set it into grid
-You need to switch to "Devices and Grids" tab:  
+Keyboard structure can be irregular, so for some keyboards it's good to have 2 times more columns, then max. button count - it help you reflect button posisition better.
+
+You can always increase or decrease grid size (but not smaller, then defined lights size) at "Devices and grids" tab.
+
+## How to define lights and it's grid positions?
+
+Switch to "Devices and Grids" tab.
+
 !["Devices and Grids" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-devices-6.png?raw=true)
 
-You will see hardware devices present into the system at the left-top list. But for the first start, no lights defined yet, so you can press "Detect Devices" button if you want to look up your gear into my database. You will see "Device detection result" dialog. Check all devices corresponding of what you have (do not use "similar" models, light IDs vary from model to model!), then press "Apply selected". Lights and grids for selected devices will be assigned automatically from the database.
+In case you don't have lights defined, app switch into it automatically, and will prevent switching to other "Lights" tab. You can't oprate lights which is not defined.
 
-If some devices do not present into database (or have no grids into it), you need to assign it manually.
+Check you have some devices detected into "Device:" list at upper left corner.
 
-Decide do you will use grids or not - it will be needed for spatial effects like gauges and grid effect. In case you have the low number of lights (like on desktops and mouses) and will not use light position - you can skip grid creation and define lights by name only.
+### Automatic lights detection
 
-At first start, one default 20x6 grid named "Main" created. You can double-click on grid name to rename it.  
-Define grid size according to your gear layout - for keyboard, you need to count maximal rows and columns across it (don't forget to add one row for power button and one row for touchpad if you have different lights for it), then use sliders near grid to set it to corresponding size. For other parts (screen, front, back, monitor back, etc.) choose grid size according to light's layout and your preferences.
+Press "Detect Devices" button. You will see the dialogue with a list of devices which fits hardware you have. Check devices fits you exact hardware model and press "Apply selected" - this fill lights and grids automatically.
 
-Now it's time to check lights and set it to the grid.  
-Select a device into device list (you can double-click on it to change its name).  
-Take a look at "Lights" block at right - it used to define current light parameters and navigate across device lights.  
-Selected light highlighted on grid (if defined) and physical light change color to "Highlight" color (click on it to change it).  
-Use "<" (previous) and ">" (next) buttons (or use keyboard shortcut - Shift+Left and Shift+Right) to navigate across device lights. Some of them not used, some will change color to the one defined at "Highlight" then selected.
+Unfortunately, it's not possible to detect exact hardaware type, so application will guess for the same chip IDs. But real light mappings can be different from device to device. That's why is BAD idea to select "similar" hardware. Use manual setup in case it not listed into detection list.
 
-So your task now is navigating trough lights and check if any physical light change it's color (please keep in mind - hardware power button does not change it completely, but blink between its color and "Highlight" color instead).
+### Manual lights setup
 
-Then you detect it does, assign it to the grid or set its name for future use.  
-In case you set it to grid, left-click on an empty grid cell to assign light to this position, click-and-drag to assign it to a square area, click again to clean the grid cell. You can also right-click on the grid cell to remove assignment (even from different light).  
-Optionally, set light name and parameters (power, indicator) of the selected light, or change its name into top-right name field if you don't need grid assignment.
+In case automatic detection doesn't have data about some of you hardware devices, you need to set it up manually. It's a one-time opreation, later used for all tools functionality.
 
-You need to continue this process until all lights from the device are assigned to grid.  
-Use "|<" (first) and ">|" (last) buttons (keyboard shortcuts Shift+Home and Shift+End) to select first/last assigned lights. You can also left-click on an assigned grid cell to select the light it assigned for. "Reset" button remove all current light assignments and it's data - it will be not used anymore until you assign it again.
+Manual setup is step-by-step, at the each step you define one light. To doing this, keep you eye at right part of the "Devices and grids" dialog.
 
-Please, don't forget to press "Save Lights and Grids" button and share your device settings for the community (it will be added to detection database)!
+First, take a look at "Selected light" block. Number is current light ID in action.  
+Check real device - did this ID change physical light color (light color will be changed to "Highlight" color, press it to change if you wish)?
+In case some physical light changed, set it up:
+- If you plan to use grids, just click on corresponging grid position (you can also click-and-grag to set light to more, then one cell). This will also fill light name to default value.
+- If you don't plan to use grids, just enter any light name into "Lights:" edit box.
+- For per-key RGB keyboards, it's a good idea also assign key code to light - "Keyboard" grid effect will not work if you don't do so. It can be done automatically for per-key RGB keyboard devices after you click on grid, or you can press "Key" bytton to change/set it.
+- Setting key code open key set dialog. Just press corresponding keyboard key to record it code, as well as set its name to key name. Please keep in minf - some keys, like Fn, does not have a key code, so name sould be set manually.
+- DO NOT use "ESC" button to close this dialog, you set current light to "ESC" key instead! Just press "x" button by mouse to cancel.
 
-Now let's set some colors and effects!
+Some light IDs may not have physical light connected, it's normal situation.
 
-### Create zones and assign colors
+After you set light, or configure out it not connected, press ">" button (or use keyboard shortcut Shift+Right) to select next light and repeat operation above until all physical lights setted up.
+
+You can use other navigation buttons - "|<" (Shift+Home) to navigate to first defined light, ">|" (Shift+End) to the last defined, "<" (Shift+Left) to previous one (defined or not).  
+"Reset" button clear all current light data, in case you set it up by mistake.  
+
+Some other support functions for editing:
+- You can select light from the list to edit it
+- You can change light name any time just typing it into edit box
+- You can set special light types (Hardware power button, Indicator - like NumLock light, Wifi, HDD) into "Current light:" block
+- You can left-click on grid cell to select light it assigned for
+- You can right-click/click-and-drag on grid cell to clean it from any light assignment
+- You can press "X" button near grid to clean this grid from all lights (careful!)
+
+After you finish setting lights from current device, select other device (if you have more, then one) from "Devices:" list and set it up as well.
+
+You can also add/remove grid by pressing "+" and "-" buttons at grid block, as well as change grid name by double-click on it.  
+Additionally, you can change device name (double-click on it as well), or clear all device lights data (carelul!) by pressing "Clear device" button.
+
+And don't forget to press "Save lights and grids" button then you finish to backup it and share to community - it helps other guys with the same hardware (it will be added to detection database)!
+
+## Let's set some colors and effects
+
+After you setup some lights one way or another, it's time to define how to control it.
+
+### Create zone and assign colors
 
 Switch to "Colors" tab:  
 !["Colors" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-colors-6.png?raw=true)
@@ -81,13 +121,15 @@ After you create a zone, assign color or effect into it.
 For colors, most of the light devices (except per-key RGB keyboards and some desktops) have hardware effects for lights. Each phase of these effects named "Action".  
 Press "+" button at "Actions" block to add new action (you can also double-click on actions list). Select action type, color and other parameters at "Actions settings" block. Zone lights should change its color to selected parameters immediately.
 
-Create as many zones as you wish. You can use "Gauge" setting (but it will not work if lights not assigned to grid) to point how to process zone at some software effects.
+For adding effect, switch to corresponding tab, process is different for different effects.
+
+Create as many zones as you wish. You can use "Gauge" setting (but it will not work if lights not assigned to grid) to point how to process zone lights position for some software effects.
 
 Well done!
 
 ## Fan/Power control setup
 
-Switch to the "Fans and Power" tab. In case you don't enable fan control yet, application ask you about fan system detection. In case detection fail, fail reason will be provided, otherwise you will see "Fans and Power":  
+Check you have "Fans and Power" tab - it will not visible in case fan control not supported at you device. Switch to it:  
 !["Fans and Power" tab](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui-fans-6.png?raw=true)
 
 1. Switch Power Mode to "Manual".
