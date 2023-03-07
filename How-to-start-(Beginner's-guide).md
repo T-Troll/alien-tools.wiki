@@ -138,15 +138,15 @@ Good to know:
 - Fan control is INDIRECT, not direct. So you can't define exact fan RPMs, but give BIOS a hint to increase it based on sensor temperature.
 - Different Power modes (it's similar to "Thermal profiles" into AWCC) have different fan profiles and CPU/GPU power limits - you can check it using something like HWINFO.
 
-Manual fan control is sensor-based, so you need to define how fan will react on sensor temperature:
-1. Select sensor you want to use for fan control from left list.
-2. From the fan list into middle, check fan(s) it should control.
-3. Define boost curve (reaction) for each of checked fans:
+Manual fan control is sensor-driven, so you need to define how fan will react on sensor temperature:
+1. Select fan you need from fan list.
+2. Select and check the sensors you want to use to control this fan from Sensors list.
+3. Define boost curve (reaction) for each of checked sensors:
    1. Select fan.
    2. Click anywhere inside the fan curve window to add a new point (or click on an existing point to drag it to the other position).
    3. Keep pressing the left mouse button and drag it to the desired temperature/boost position.
    4. You can click the right mouse button at any point to remove it.
-5. Repeat for different sensor/fans combination.
+5. Repeat for different sensor/fan combination.
 
 What also good to know about fan control:
 - Cooling system are joined at modern notebooks. It's a good idea to set, for example, both CPU and GPU fans for CPU cooling, but with different rate.
