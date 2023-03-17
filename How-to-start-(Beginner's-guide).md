@@ -72,13 +72,15 @@ In case automatic detection doesn't have data about some of you hardware devices
 
 Manual setup is step-by-step, at the each step you define one light. To doing this, keep you eye at right part of the "Devices and grids" dialog.
 
-First, take a look at "Selected light" block. Number is current light ID in action.  
+First, select device you want to check from the left list. You can have mulpiply devices there, f.e. notebooks usually have 2 (one for tron and one for keyboard), all external (monitor, keyboard, mouse) will have separate device too.
+
+Then, take a look at "Selected light" block. Number is current light ID in action.  
 Check real device - did this ID change physical light color (light color will be changed to "Highlight" color, press it to change if you wish)?
 In case some physical light changed, set it up:
 - If you plan to use grids, just click on corresponging grid position (you can also click-and-grag to set light to more, then one cell). This will also fill light name to default value.
 - If you don't plan to use grids, just enter any light name into "Lights:" edit box.
-- For per-key RGB keyboards, it's a good idea also assign key code to light - "Keyboard" grid effect will not work if you don't do so. It can be done automatically for per-key RGB keyboard devices after you click on grid, or you can press "Key" bytton to change/set it.
-- Setting key code open key set dialog. Just press corresponding keyboard key to record it code, as well as set its name to key name. Please keep in minf - some keys, like Fn, does not have a key code, so name sould be set manually.
+- For per-key RGB keyboards, it's a good idea also assign key code to light - "Keyboard" grid effect will not work if you don't do so. It can be done automatically for per-key RGB keyboard devices after you click on grid, or you can press "Key" button to change/set it.
+- Setting key code open key set dialog. Just press corresponding keyboard key to record it code, as well as set its name to key name. Please keep in mind - some keys, like Fn, does not have a key code, so name sould be set manually.
 - DO NOT use "ESC" button to close this dialog, you set current light to "ESC" key instead! Just press "x" button by mouse to cancel.
 
 Some light IDs may not have physical light connected, it's normal situation.
