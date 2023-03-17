@@ -74,8 +74,8 @@ Manual setup is step-by-step, at the each step you define one light. To doing th
 
 First, select device you want to check from the left list. You can have mulpiply devices there, f.e. notebooks usually have 2 (one for tron and one for keyboard), all external (monitor, keyboard, mouse) will have separate device too.
 
-Then, take a look at "Selected light" block. Number is current light ID in action.  
-Check real device - did this ID change physical light color (light color will be changed to "Highlight" color, press it to change if you wish)?
+Then, take a look at "Selected light" block. Number near "Selected light:" is lightID in action.  
+Check real device - did this ID change physical light color (light color will be changed to "Highlight" button color, press it to change to other)?
 In case some physical light changed, set it up:
 - If you plan to use grids, just click on corresponging grid position (you can also click-and-grag to set light to more, then one cell). This will also fill light name to default value.
 - If you don't plan to use grids, just enter any light name into "Lights:" edit box.
@@ -83,9 +83,9 @@ In case some physical light changed, set it up:
 - Setting key code open key set dialog. Just press corresponding keyboard key to record it code, as well as set its name to key name. Please keep in mind - some keys, like Fn, does not have a key code, so name sould be set manually.
 - DO NOT use "ESC" button to close this dialog, you set current light to "ESC" key instead! Just press "x" button by mouse to cancel.
 
-Some light IDs may not have physical light connected, it's normal situation.
+Some light IDs may not have physical light connected, it's normal situation, just skip it.
 
-After you set light, or configure out it not connected, press ">" button (or use keyboard shortcut Shift+Right) to select next light and repeat operation above until all physical lights setted up.
+After you set light, or configure out it not connected, press ">" button (or use keyboard shortcut Shift+Right) to select next light and repeat operation above until all physical lights from device setted up. Already setted lights will fade black after set.
 
 You can use other navigation buttons - "|<" (Shift+Home) to navigate to first defined light, ">|" (Shift+End) to the last defined, "<" (Shift+Left) to previous one (defined or not).  
 "Reset" button clear all current light data, in case you set it up by mistake.  
