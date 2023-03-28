@@ -12,7 +12,7 @@ The rest of the tabs operate this set of lights, and define default colors ("Col
 
 ### What is the Zone?
 
-The group of the lights you want to control at once. For example, it can be keyboard row/column, WASD keys, cursor keys... And individual light (like power button) as well. Zones defined from light positions at the grid(s).
+The group of the lights you want to control at once. For example, it can be keyboard row/column, WASD keys, cursor keys... And individual light (like power button) as well. Zones can be defined from light positions at the grid(s) and selected by light names from the global light list.
 
 "WASD" keys zone selected at this screenshot:  
 !["WASD" zone](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/gui_zonesel.png?raw=true)
