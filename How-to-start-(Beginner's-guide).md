@@ -6,6 +6,10 @@ This document is the beginner's guide, helping to start using `AlienFX-GUI` from
 
 Starting from release v6, `AlienFX-GUI` using "Grid&Zones" light control concept, instead of per-light control only into previous releases.
 
+There are "Devices and Grids" tab, which tell the tools what light devices your system have, as well as how many and which lights defined for every of them. It not operate lights in itself, but define which lights can be operated by other settings.
+
+The rest of the tabs operate this set of lights, and define default colors ("Colors" tab) and various effects (the rest of the tabs).
+
 ### What is the Zone?
 
 The group of the lights you want to control at once. For example, it can be keyboard row/column, WASD keys, cursor keys... And individual light (like power button) as well. Zones defined from light positions at the grid(s).
