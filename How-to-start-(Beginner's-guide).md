@@ -52,7 +52,7 @@ Count how much lights (buttons in case of RGB keyboard) you have at longer row o
 
 Keyboard structure can be irregular, so for some keyboards it's good to have 2 times more columns, then max. button count - it help you reflect button posisition better.
 
-You can always increase or decrease grid size (but not smaller, then defined lights size) at "Devices and grids" tab.
+You can always increase or decrease grid size at "Devices and grids" tab using arrow buttons near the grid (it can add or remove row/column).
 
 ## How to define lights and it's grid positions?
 
@@ -68,18 +68,18 @@ Check you have some devices detected into "Device:" list at upper left corner.
 
 Press "Detect Devices" button. You will see the dialogue with a list of devices which fits hardware you have. Check devices fits you exact hardware model and press "Apply selected" - this fill lights and grids automatically.
 
-Unfortunately, it's not possible to detect exact hardaware type, so application will guess for the same chip IDs. But real light mappings can be different from device to device. That's why is BAD idea to select "similar" hardware. Use manual setup in case it not listed into detection list.
+Unfortunately, it's not possible to detect exact hardaware type, so application will guess for the same chip IDs. But real light mappings can be different from device to device. That's why is BAD idea to select "similar" hardware. Use manual setup in case you device not listed into detection list.
 
 ### Manual lights setup
 
-In case automatic detection doesn't have data about some of you hardware devices, you need to set it up manually. It's a one-time opreation, later used for all tools functionality.
+In case automatic detection doesn't have data about some of you hardware devices, you need to set it up manually. It's a one-time opreation, later used for all tools. Keep in mind setting lighs here does not control it, just tell tools you have this lights in action!
 
 Manual setup is step-by-step, at the each step you define one light. To doing this, keep you eye at right part of the "Devices and grids" dialog.
 
-First, select device you want to check from the left list. You can have mulpiply devices there, f.e. notebooks usually have 2 (one for tron and one for keyboard), all external (monitor, keyboard, mouse) will have separate device too.
+First, select device you want to check from the left list. You can have mulpiply devices there, f.e. notebooks usually have 2 (one for tron lights and one for keyboard lights), all external (monitor, keyboard, mouse) will have separate device too.
 
 Then, take a look at "Selected light" block. Number near "Selected light:" is lightID in action.  
-Check real device - did this ID change physical light color (light color will be changed to "Highlight" button color, press it to change to other)?
+Check real device - did this ID change physical light color (light color will be changed to "Highlight" button color, press it to change to other one)?
 In case some physical light changed, set it up:
 - If you plan to use grids, just click on corresponging grid position (you can also click-and-grag to set light to more, then one cell). This will also fill light name to default value.
 - If you don't plan to use grids, just enter any light name into "Lights:" edit box.
@@ -124,12 +124,12 @@ Assign lights into zone selecting it from grid (left-click on grid cell or click
 The number left of the zone name reveal how many physical lights assigned to this zone.
 
 After you create a zone, assign color or effect into it.  
-For colors, most of the light devices (except per-key RGB keyboards and some desktops) have hardware effects for lights. Each phase of these effects named "Action".  
+For colors, most of the light devices (except per-key RGB keyboards and some desktops - but you still can emulate it using "Grid effect") have hardware effects for lights. Each phase of these effects named "Action".  
 Press "+" button at "Actions" block to add new action (you can also double-click on actions list). Select action type, color and other parameters at "Actions settings" block. Zone lights should change its color to selected parameters immediately.
 
 For adding software effect to zone, switch to corresponding tab, process is different for different effects.
 
-Create as many zones as you wish. You can use "Gauge" setting (but it will not work if lights not assigned to grid) to point how to process zone lights position for some software effects.
+Create as many zones as you wish. You can use "Gauge" setting (but it will not work if lights not assigned to grid) to point how to process zone lights position for some software effects or make gradient color set for it.
 
 Well done!
 
@@ -164,7 +164,7 @@ What also good to know about fan control:
 
 You can play with hardware effects, mixing different actions types and settings.
 
-The other big thing is software effects (but keep in mind it will stop hardware effects due to hardware limitation!) - switch to corresponding tab ("Events monitoring", "Ambient", "Haptics", "Grid effects"), select zone or create new one and set it up. Effect in action shown at "Software effect" dropdown.
+The other big thing is software effects (but keep in mind it will stop hardware effects due to hardware limitation!) - switch to corresponding tab ("Events monitoring", "Ambient", "Haptics", "Grid effects"), select zone or create new one and set it up. Effects in action shown at tray icon tooltip.
 
 You can use "Profiles" tab for automatization - you can create as many profiles with different light and effect settings as you wish, then switch it manually or according to running/active application(s), power state and even function key pressed. You can also assign "Global" (device-wide) hardware effect for devices supporting it there.
 
