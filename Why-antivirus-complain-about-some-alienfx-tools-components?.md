@@ -1,31 +1,27 @@
-## Why it happened?
+## Why did it happen?
 
-Being short, Microsoft is not friendly to open-source developers. From Windows 10 release 1907, they require sign for every driver, and it's hard (and not cheap) to obtain (it's a high-grade license cost some hundred dollars every year).  
-There is no free or cheap way to obtain it.
+There are two main reasons.
 
-I need low-level ACPI methods access to control fans and powers, so i use hack-method to load my unsigned driver (working on the top of standard acpi.sys).
+First, Microsoft is not friendly to open-source developers. Starting with Windows 10 release 1907, Microsoft requires a signature for every driver. Obtaining this signature is difficult and expensive, as it requires a high-grade license that costs several hundred dollars each year.  
+There is no free or cheap way to obtain it. Also, this time, Microsoft marks any executable without a signature as "suspicious" too. Welcome, big corps, but not open source!
 
-## Why antivirus complain in this case?
+Second one - this tool works close to hardware. I need low-level methods to control fans and powers; the use of low-level methods makes antivirus suspicious. 
+## Why does the antivirus complain in this case?
 
-Modern antivirus not only complain about dangerous software, but often complain about "unwanted" (especially Microsoft one). Like game cheats, cracks, etc. This is this case.
+Modern antivirus not only complains about dangerous software but often complains about "unwanted" (especially Microsoft ones). Like game cheats, cracks, etc. For Defender, it's this case. For example, one of the [clean false-positives](https://github.com/T-Troll/alienfx-tools/issues/607)
+
+For others, some low-level methods look suspicious. For example, here is a VirusTotal [report](https://www.virustotal.com/gui/file/99b49f3e549007477d58fad82b28528564d2229713a78b0d3b8c90c91369eadf); let's check it:
+![VirusTotal report](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/virustotal.png?raw=true)
+So, what did we see?
+- Detect debug environment: True, but, in fact, it's just reading the process list to switch profiles after the running app is detected.
+- Contains PE: False. No binary data inside any tool.
+- Calls WMI: True. All fan and power control for the V2 fan SDK utilize WMI calls (as well as AWCC). For the V1 fan SDK, it's even worse — I use a hack method to load my unsigned driver for ACPI method calls (working on top of the standard acpi.sys).
+- Long Sleeps: True. I can decrease it, but your CPU will be fried with useless load and WMI calls. I prefer not to interfere with your apps and games' performance if not needed.
 
 ## Is it dangerous?
 
-This method never used by viruses, but some game cheats share it, so no, it's not dangerous.
-
-Additionally, i share all source code (both for driver and loader) here, so you can check what it's doing and build yourself to be sure.
-
-## Can i stop this?
-
-Yes, if you don't plan to use fan control functions and applications.  
-Just remove `kdl.dll`, and antivirus stop to complain. But all fan-control functions stop working, so you can also remove `hwacc.sys`, `AlienFan-CLI` and `AlienFan-GUI` as useless.
-Light control applications continue working after this.
-
-## Is it any alternatives?
-
-Yes. At the starting of development, i debug all in Test Mode. I Still can publish driver working in Test Mode, but... This is dangerous - any software can start any kernel driver in case Test Mode enabled!  
-Also, you should enable it again at any system start (it's a one-time setting).
+Decide yourself. I can only mention about 100% of the source code available in this repository, so you can download it, check it, and build the tools themselves.
 
 ## I know how to solve it the other way!
 
-You are welcome to open issue/contact me in Discord server and discuss!
+You are welcome to open an issue/contact me in the Discord server and discuss!
