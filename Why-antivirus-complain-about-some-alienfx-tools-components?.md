@@ -16,7 +16,7 @@ For others, some low-level methods look suspicious. For example, here is a Virus
 So, what did we see?
 - Detect debug environment: True, but, in fact, it's just reading the process list to switch profiles after the running app is detected.
 - Contains PE: False. No binary data inside any tool.
-- Calls WMI: True. All fan and power control for the V2 fan SDK utilize WMI calls (as well as AWCC). For the V1 fan SDK, it's even worse — I use a hack method to load my unsigned driver for ACPI method calls (working on top of the standard acpi.sys).
+- Calls WMI: True. All fan and power control for the V2 fan SDK utilizes WMI calls (as well as AWCC). For the V1 fan SDK, it's even worse — I use a hack method to load my unsigned driver for ACPI method calls (working on top of the standard acpi.sys).
 - Long Sleeps: True. I can decrease it, but your CPU will be fried with useless load and WMI calls. I prefer not to interfere with your apps and games' performance if not needed.
 
 ## Is it dangerous?
