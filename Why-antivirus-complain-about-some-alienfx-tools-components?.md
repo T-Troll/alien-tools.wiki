@@ -8,10 +8,10 @@ There is no free or cheap way to obtain it. Also, this time, Microsoft marks any
 Second one - this tool works close to hardware. I need low-level methods to control fans and powers; the use of low-level methods makes antivirus suspicious. 
 ## Why does the antivirus complain in this case?
 
-Modern antivirus not only complains about dangerous software but often complains about "unwanted" (especially Microsoft ones). Like game cheats, cracks, etc. For Defender, it's this case. Here is one [clean false positive](https://github.com/T-Troll/alienfx-tools/issues/607).
+Modern antivirus not only complains about dangerous software but often complains about "unwanted" (especially Microsoft ones). Like game cheats, cracks, etc. For Defender, it's this case. Here is one [clean false positive](https://github.com/T-Troll/alien-tools/issues/607).
 
 For others, some low-level methods look suspicious. For example, here is a VirusTotal [report](https://www.virustotal.com/gui/file/99b49f3e549007477d58fad82b28528564d2229713a78b0d3b8c90c91369eadf); let's check it:
-![VirusTotal report](https://github.com/T-Troll/alienfx-tools/blob/master/Doc/img/virusTotal.png?raw=true)
+![VirusTotal report](https://github.com/T-Troll/alien-tools/blob/master/Doc/img/virusTotal.png?raw=true)
 
 So, what did we see?
 - Detect debug environment: True, but, in fact, it's just reading the process list to switch profiles after the running app is detected.
